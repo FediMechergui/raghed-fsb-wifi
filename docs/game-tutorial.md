@@ -164,6 +164,17 @@ Stand on the ground and press **U** to open *Portrait / FSB*. Drag with the left
 
 ## Saves and troubleshooting
 
+### If the game closes during launch
+
+1. [Download Raghed_Compat.zip](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/Raghed_Compat.zip) on Windows x64. Choose **Extract all** and start `Raghed_Compat.exe`. Keep the original game installed if you like. Run one edition at a time because they share mission progress.
+2. If the OpenGL launch fails, close the error window and run `Jouer_Direct3D11.cmd` from the extracted folder. This uses the bundled ANGLE renderer. The first launch may take a few minutes.
+3. If both modes fail, try `Test_sans_son.cmd`. It uses the default graphics settings and disables audio for that run. The French instructions are in `LISEZMOI.txt`.
+4. Before trying again, check `%APPDATA%\FSB Signal\logs\compatibility.log`. Save the last few `BOOT` lines and any errors. If the game closes too early to write a log, press **Win + R**, enter `perfmon /rel` and open the technical details for that crash if available. For a support request, include the launcher you used, GPU model, faulting module and exception code. Remove personal paths first.
+
+The compatibility edition caps rendering at 30 FPS. Leave it in *Mode fluidité* for the first launch. **F3** adds shadows and a screen filter in this edition.
+
+### Saved files
+
 On Windows, press **Win + R**, enter `%APPDATA%\FSB Signal` and press **Enter**.
 
 | File | What it contains |
@@ -179,7 +190,7 @@ On Windows, press **Win + R**, enter `%APPDATA%\FSB Signal` and press **Enter**.
 | A student will not talk | Finish or close any open panel, stop jumping and move into clear view. Wait for *Parler à…*. Only **T** starts the main case. |
 | A room search fails | Look for *Code introuvable*. Check zeros and letters, then try `E012` or `B15` and press **Enter**. |
 | The controls do something unexpected | Check whether you are walking, viewing a map, talking or taking a portrait. **F1** shows walking controls. Close help with **F1**, **Enter** or **Esc**. |
-| Performance is poor | Press **F3** while walking and look for *Mode fluidité*. **F11** toggles fullscreen. If the game cannot start, check the graphics driver and Vulkan support. |
+| Performance is poor | Use *Mode fluidité* while walking. **F3** toggles the rendering options. **F11** toggles fullscreen. For launch failures, try the [compatibility edition](#if-the-game-closes-during-launch). |
 | Sound is missing | **F2** controls ambience and voices, **F4** controls music, and **K** controls the detector clicks. |
 | You want a fresh investigation | Open **F1**, then press **Delete** (*Suppr*). This resets the mission and its two case readings. Your saved outfit and best lap remain. |
 

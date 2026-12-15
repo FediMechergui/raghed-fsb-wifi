@@ -52,6 +52,20 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "$destination\Raghed.exe"
 
 The [export preset](../FSB_Godot/export_presets.cfg) embeds the pack. Keep its JSON, BIN and CSV filters so the runtime can load its raw tables. To build an optional MSI, use **64-bit CPython 3.12 on Windows** and run `py -3.12 work/installer/raghed_msi.py --verify`. The [installer builder](../work/installer/raghed_msi.py) compares a Windows Installer administrative extraction with the executable. It does not perform a normal installation. Increment the three-part `--version` when distributing a later build. Published [SHA-256 values](../Raghed_SHA256.txt) apply to the exact downloadable files. Local builds can have different hashes.
 
+## Build the Windows compatibility edition
+
+The optional [compatibility ZIP](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/Raghed_Compat.zip) was published after the original v1.1.0 tag. Use [build_compat.py](../tools/build_compat.py) from the default branch with the v1.1.0 game sources. The same script is included under `Source` in the compatibility ZIP. With Python 3.12, run the following command at the repository root on the default branch.
+
+```sh
+python tools/build_compat.py FSB_Godot outputs/FSB_Compat
+```
+
+Use a new destination each time. The script copies the project, selects the Compatibility renderer before startup, reduces the terrain mask and texture sizes, and adds a loading screen and startup logging. Import `outputs/FSB_Compat/project.godot` with Godot 4.8 stable. Export the **Windows Desktop** release preset with the matching templates to `outputs/Raghed_Compat.exe`. The executable includes its game pack and engine.
+
+Launch normally for OpenGL. Pass `--rendering-driver opengl3_angle` for Direct3D 11 or `--audio-driver Dummy` to test a launch without sound. The [troubleshooting guide](game-tutorial.md#if-the-game-closes-during-launch) lists the startup log and launcher names.
+
+The SHA-256 of the published `Raghed_Compat.zip` is `96aac020d9e5fedc5159f36d38674bfece75705ace4236d1f859ca74db629c7d`. The executable checksum is inside the ZIP in `Notices/SHA256.txt`.
+
 ## Exercise the exported game
 
 Run in a graphics-capable desktop session with a separate capture directory. The automated route opens a game window and writes screenshots. It takes longer than an ordinary launch. Use a fresh folder to avoid mixing old and new captures.

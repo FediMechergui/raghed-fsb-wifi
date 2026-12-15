@@ -10,6 +10,8 @@ Explore a reconstruction of the Faculté des Sciences de Bizerte in Zarzouna, Tu
 
 Choose the portable `Raghed.exe` or the per-user installer `Raghed.msi`. Both include the Godot runtime. Use Windows x64 with a Vulkan-capable driver. The files are unsigned. The game runs offline with French dialogue and subtitles.
 
+**If the game closes before Raghed appears**, [download the Windows x64 compatibility edition](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/Raghed_Compat.zip). Extract the ZIP and open `Raghed_Compat.exe`. It starts in a 960 × 600 window using OpenGL with lighter effects. The ZIP includes a [Direct3D 11 fallback](docs/game-tutorial.md#if-the-game-closes-during-launch) and a French troubleshooting guide. Both editions use the same saved game.
+
 Press **T** by Inès, **M** to raise the meter, **J** for link details and **X** to record a reading. Start near AP06, then use **1** and **E** to enter building 15 and find E012. Use **F1** for help and **U** for portrait mode.
 
 ## Find what you need
