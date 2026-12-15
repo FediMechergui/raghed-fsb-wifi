@@ -1,0 +1,720 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420"><rect width="594" height="420" fill="white"/>
+<polyline points="11.00,10.00 13.00,10.00 13.00,29.00 11.00,29.00 11.00,10.00" stroke="#00736E" stroke-width="0" stroke-linejoin="round" fill="#00736E"/>
+<text x="17" y="15" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="4" fill="#00736E" text-anchor="start">FACULTÉ DES SCIENCES DE BIZERTE     /     ZARZOUNA     •     INFRASTRUCTURE WI-FI</text>
+<text x="17" y="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="9" fill="#112E44" text-anchor="start">Cheminements proposés et longueurs de câble</text>
+<text x="583" y="15" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="4" fill="#425F6F" text-anchor="end">AVANT-PROJET     /     15 DÉC. 2026</text>
+<text x="583" y="27" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="6" fill="#112E44" text-anchor="end">01     /     01</text>
+<polyline points="11.00,35.00 583.00,35.00 583.00,35.60 11.00,35.60 11.00,35.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<polyline points="11.00,42.00 397.00,42.00 397.00,385.00 11.00,385.00 11.00,42.00" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<polyline points="54.00,42.00 54.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,68.00 397.00,68.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="54" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">577950</text>
+<text x="13" y="69" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4125020</text>
+<polyline points="104.00,42.00 104.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,118.00 397.00,118.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="104" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578000</text>
+<text x="13" y="119" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124970</text>
+<polyline points="154.00,42.00 154.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,168.00 397.00,168.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="154" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578050</text>
+<text x="13" y="169" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124920</text>
+<polyline points="204.00,42.00 204.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,218.00 397.00,218.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="204" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578100</text>
+<text x="13" y="219" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124870</text>
+<polyline points="254.00,42.00 254.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,268.00 397.00,268.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="254" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578150</text>
+<text x="13" y="269" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124820</text>
+<polyline points="304.00,42.00 304.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,318.00 397.00,318.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="304" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578200</text>
+<text x="13" y="319" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124770</text>
+<polyline points="354.00,42.00 354.00,385.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<polyline points="11.00,368.00 397.00,368.00" stroke="#E1E9EC" stroke-width="0.2" stroke-linejoin="round" fill="none"/>
+<text x="354" y="47" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="middle">578250</text>
+<text x="13" y="369" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="2.6" fill="#425F6F" text-anchor="start">4124720</text>
+<polyline points="169.97,369.68 22.54,171.76 33.93,159.18 45.18,146.75 37.97,135.17 37.07,133.73 113.10,84.15 108.57,75.99 130.06,62.12 149.23,57.50 171.88,57.64 187.37,63.30 206.00,74.05 245.08,106.84 337.49,191.73 392.46,245.30 227.94,354.62 208.17,359.75 169.97,369.68" stroke="#A8BDC3" stroke-width="0.6" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="107.02,167.17 106.12,167.37 105.34,166.87 94.19,150.75 93.99,149.86 94.49,149.08 95.81,148.17 96.70,147.98 97.48,148.48 108.63,164.59 108.83,165.49 108.33,166.26 107.02,167.17" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="149.14,163.37 131.08,175.93 130.00,174.37 148.09,161.84 149.14,163.37" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="136.55,206.32 134.66,207.63 133.76,207.82 132.99,207.32 125.82,196.97 125.63,196.07 126.12,195.30 128.01,193.99 128.91,193.79 129.68,194.29 136.86,204.65 137.05,205.55 136.55,206.32" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="146.00,209.87 142.41,204.69 143.28,204.09 133.72,190.28 133.53,189.38 134.02,188.61 136.41,186.96 137.31,186.76 138.08,187.26 150.94,205.84 151.06,206.37 146.00,209.87" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="137.61,208.45 138.10,207.68 139.22,206.90 142.81,212.08 141.12,213.26 140.82,213.71 137.80,209.35 137.61,208.45" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="131.58,224.96 116.87,235.15 115.97,235.35 115.20,234.85 110.59,228.19 110.39,227.29 110.89,226.52 125.61,216.33 126.50,216.14 127.28,216.63 131.89,223.29 132.08,224.19 131.58,224.96" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="107.21,241.23 106.31,241.43 105.54,240.93 101.78,235.50 101.59,234.60 102.09,233.83 106.12,231.04 107.01,230.85 107.79,231.35 111.54,236.77 111.74,237.67 111.24,238.44 107.21,241.23" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="188.29,261.11 181.43,265.86 179.64,266.25 178.09,265.25 169.32,252.59 168.94,250.80 169.93,249.25 178.81,243.10 180.61,242.72 182.15,243.71 189.75,254.69 187.61,258.00 188.29,261.11" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="210.13,245.13 209.14,246.68 200.72,252.50 198.04,250.78 194.19,251.61 186.59,240.64 186.20,238.84 187.20,237.30 197.64,230.07 199.43,229.68 200.98,230.68 209.75,243.34 210.13,245.13" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="202.66,277.55 193.78,283.70 191.99,284.09 190.45,283.09 183.90,273.64 183.51,271.84 184.51,270.30 191.36,265.55 194.04,267.28 197.89,266.44 203.27,274.21 203.66,276.01 202.66,277.55" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="221.49,264.52 211.05,271.75 209.25,272.13 207.71,271.14 202.33,263.37 204.47,260.06 203.79,256.94 212.21,251.12 214.01,250.73 215.55,251.72 222.10,261.18 222.49,262.97 221.49,264.52" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="206.25,340.87 204.85,341.84 204.40,341.94 204.32,335.98 206.55,339.20 206.75,340.10 206.25,340.87" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="198.42,332.55 200.08,331.53 200.16,337.17 198.12,334.22 197.92,333.32 198.42,332.55" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="232.65,322.96 228.87,325.58 227.97,325.77 227.19,325.27 226.23,323.88 226.03,322.98 226.53,322.21 230.31,319.59 231.21,319.39 231.98,319.89 232.95,321.29 233.14,322.19 232.65,322.96" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="129.01,86.87 128.11,87.06 127.34,86.56 124.72,82.78 124.53,81.88 125.03,81.11 145.42,66.99 146.31,66.80 147.09,67.30 149.70,71.08 149.90,71.98 149.40,72.75 129.01,86.87" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="148.95,103.28 148.45,104.06 138.96,110.63 139.06,110.47 138.42,107.48 130.79,96.46 129.88,95.88 138.61,89.83 139.50,89.64 140.28,90.14 148.76,102.39 148.95,103.28" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="163.74,94.15 151.74,102.46 150.94,102.64 150.17,102.14 148.23,99.34 148.04,98.45 148.54,97.67 162.35,88.11 163.25,87.92 164.02,88.41 165.48,90.52 163.74,94.15" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="156.67,133.58 156.17,134.35 154.59,135.44 153.71,134.87 151.09,135.44 150.02,136.18 147.00,131.81 153.00,127.66 156.48,132.68 156.67,133.58" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="144.55,116.07 145.32,116.56 151.07,124.88 145.07,129.03 139.32,120.72 139.12,119.82 139.62,119.05 143.65,116.26 144.55,116.07" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="133.61,123.64 134.38,124.14 145.09,139.59 142.46,141.42 131.75,125.96 131.56,125.06 132.06,124.29 132.71,123.83 133.61,123.64" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="238.09,132.85 237.68,133.13 236.78,133.33 236.01,132.83 224.79,116.64 224.60,115.74 225.10,114.97 225.51,114.68 226.41,114.49 227.18,114.98 238.39,131.18 238.59,132.08 238.09,132.85" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="218.01,153.56 217.11,153.76 216.34,153.26 201.77,132.21 201.57,131.32 202.07,130.54 203.47,129.58 204.37,129.38 205.14,129.88 219.71,150.93 219.91,151.82 219.41,152.60 218.01,153.56" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="261.29,144.76 257.35,147.49 256.45,147.68 255.68,147.19 234.10,116.03 233.91,115.13 234.41,114.36 238.35,111.62 239.25,111.43 240.02,111.93 261.60,143.09 261.79,143.99 261.29,144.76" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="229.74,167.34 229.08,167.79 228.18,167.99 227.41,167.49 222.51,160.42 222.32,159.52 222.82,158.75 223.47,158.30 224.37,158.10 225.14,158.60 230.04,165.67 230.23,166.57 229.74,167.34" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="281.99,160.59 271.88,167.59 270.98,167.79 270.21,167.29 263.32,157.34 263.12,156.44 263.62,155.67 273.74,148.67 274.63,148.48 275.40,148.97 282.29,158.92 282.49,159.82 281.99,160.59" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="273.65,231.81 272.58,232.55 271.68,232.74 270.91,232.24 253.72,207.41 253.52,206.52 254.02,205.75 255.09,205.00 255.99,204.81 256.76,205.31 273.95,230.14 274.14,231.03 273.65,231.81" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="261.24,247.09 260.17,247.83 259.27,248.02 258.50,247.53 237.95,217.84 237.76,216.95 238.25,216.18 239.32,215.44 240.22,215.24 240.99,215.74 261.54,245.42 261.74,246.32 261.24,247.09" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="254.70,291.39 253.55,291.76 252.78,291.26 252.55,290.93 253.95,289.96 254.54,289.05 255.00,289.72 255.19,290.62 254.70,291.39" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="143.15,115.54 141.33,116.80 139.85,116.80 150.83,109.20 152.80,109.20 152.80,116.80 146.55,116.80 145.02,115.33 143.15,115.54" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="48.02,186.80 35.20,186.80 35.20,182.03 39.28,179.20 42.75,179.20 48.02,186.80" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="105.20,179.20 112.69,178.91 118.01,186.71 108.11,193.56 105.20,189.35 105.20,179.20" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="113.74,197.74 112.80,200.33 110.71,197.31 120.61,190.45 121.95,192.27 124.01,193.60 127.06,193.20 128.46,192.31 128.91,192.97 127.51,193.26 124.97,195.47 123.70,194.09 119.31,196.80 116.00,196.80 113.74,197.74" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="146.70,226.80 143.74,227.74 142.80,230.45 139.12,232.99 136.84,229.69 144.23,224.57 146.70,226.80" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="191.66,196.80 185.20,196.80 185.20,196.21 192.80,190.94 192.80,196.01 191.66,196.80" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="212.80,324.92 212.80,326.80 205.20,326.80 205.20,321.69 208.84,319.20 212.80,324.92" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="192.80,360.00 192.80,363.75 185.20,365.73 185.20,359.20 192.00,359.20 193.37,358.63 192.80,360.00" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="242.80,342.86 242.80,344.74 239.71,346.80 236.00,346.80 233.74,347.74 232.80,350.00 232.80,351.39 227.94,354.62 225.20,355.33 225.20,344.33 242.80,342.86" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="142.80,59.20 142.80,66.00 143.36,67.35 129.71,76.80 126.00,76.80 123.74,77.74 122.80,80.00 122.80,86.80 115.56,86.80 115.20,86.28 115.20,71.71 119.09,69.20 132.00,69.20 134.26,68.26 135.20,66.00 135.20,60.88 142.80,59.20" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="256.00,126.80 253.74,127.74 253.10,129.27 240.75,111.43 239.73,110.69 238.17,110.76 235.20,112.74 235.20,109.20 247.65,109.20 252.80,113.93 252.80,116.00 253.74,118.26 256.00,119.20 258.54,119.20 262.80,123.11 262.80,126.80 256.00,126.80" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="224.63,148.63 226.00,149.20 229.82,149.20 232.80,153.50 232.80,156.80 229.71,156.80 225.20,150.28 224.63,148.63" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="286.00,149.20 291.19,149.20 292.80,150.68 292.80,159.18 291.60,158.60 289.90,158.85 285.20,162.04 285.20,160.00 284.26,157.74 281.89,156.80 276.13,148.47 275.20,147.80 275.20,139.20 280.31,139.20 282.80,141.49 282.80,146.00 283.74,148.26 286.00,149.20" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="295.20,170.00 294.63,168.63 295.52,169.00 302.80,176.09 302.80,176.80 298.49,176.80 295.20,172.29 295.20,170.00" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="332.80,189.20 332.80,196.80 329.90,196.80 315.20,180.95 315.20,179.20 322.80,179.20 322.80,186.00 323.74,188.26 326.00,189.20 332.80,189.20" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="314.63,207.37 315.20,206.00 315.20,188.36 323.76,197.73 322.80,200.00 322.80,206.80 316.00,206.80 314.63,207.37" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="282.80,226.05 282.80,226.80 278.18,226.80 275.20,222.49 275.20,219.20 278.05,219.20 282.80,226.05" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="310.20,216.80 305.20,216.80 305.20,209.20 312.00,209.20 313.37,208.63 312.80,210.00 312.80,215.00 310.20,216.80" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#E4F1E5"/>
+<polyline points="293.53,171.50 313.85,199.38 299.04,210.09 278.71,182.22 293.53,171.50" stroke="#A8BDC3" stroke-width="0.25" stroke-linejoin="round" fill="#E1EDF1"/>
+<polyline points="284.08,244.36 314.18,227.33 323.89,244.36 293.80,261.40 284.08,244.36" stroke="#A8BDC3" stroke-width="0.25" stroke-linejoin="round" fill="#E1EDF1"/>
+<polyline points="149.92,120.75 160.48,113.39 156.81,108.17 177.04,94.09 166.01,78.38 176.16,71.32 178.50,74.66 185.13,70.04 192.56,80.61 189.25,82.92 191.81,86.54 195.44,84.03 213.56,109.81 165.67,143.17 149.92,120.75" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="111.83,110.71 118.41,120.17 66.01,156.36 59.42,146.89 111.83,110.71" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="221.05,113.08 250.52,155.62 240.24,162.68 210.76,120.15 221.05,113.08" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="120.75,132.56 131.78,133.67 136.23,140.39 133.86,151.52 125.78,157.06 113.01,155.29 109.73,149.96 112.67,138.11 120.75,132.56" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="197.86,128.69 227.34,171.24 217.06,178.31 187.56,135.77 197.86,128.69" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="182.10,176.37 171.63,161.22 181.71,154.32 192.17,169.45 182.10,176.37" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="255.22,183.18 243.88,167.23 256.42,158.39 267.75,174.35 255.22,183.18" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="96.10,154.39 105.32,167.88 68.90,192.56 65.11,187.02 62.17,189.03 57.57,182.30 60.52,180.30 59.68,179.09 96.10,154.39" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="152.53,206.69 131.17,176.30 153.31,160.87 174.66,191.26 152.53,206.69" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="242.64,192.22 226.07,204.04 213.95,187.20 230.53,175.38 242.64,192.22" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="95.22,188.59 100.02,195.42 79.83,209.47 84.81,216.56 77.64,221.56 67.85,207.62 95.22,188.59" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="267.58,180.62 297.05,223.16 286.77,230.23 257.28,187.69 267.58,180.62" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="123.54,194.96 132.90,208.46 94.69,234.68 85.35,221.19 123.54,194.96" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="245.26,196.43 274.74,238.97 264.45,246.05 234.97,203.51 245.26,196.43" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="108.66,255.03 195.08,195.51 204.80,209.51 118.40,269.04 108.66,255.03" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="218.73,209.05 262.42,269.45 246.76,280.67 244.68,277.81 194.68,313.63 189.60,343.73 183.20,342.65 176.15,348.12 169.99,340.45 175.14,309.93 144.74,268.12 155.38,260.45 157.98,264.04 165.35,258.72 190.42,293.24 228.72,265.66 227.74,264.32 230.45,262.36 201.05,221.73 218.73,209.05" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="136.43,270.65 144.36,282.26 139.36,285.63 144.60,293.32 131.84,301.96 118.67,282.68 136.43,270.65" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="268.95,270.07 277.79,282.46 263.70,292.43 269.73,300.86 245.08,318.32 240.79,312.31 232.60,318.11 230.86,315.68 220.12,323.28 211.56,311.29 227.78,299.81 233.41,307.70 257.98,290.32 252.05,282.02 268.95,270.07" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="148.61,295.42 155.07,304.51 144.72,311.81 138.26,302.73 148.61,295.42" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="273.65,305.01 278.59,311.91 246.49,334.70 241.55,327.79 273.65,305.01" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="156.09,315.88 159.26,316.28 159.71,312.82 170.12,314.15 167.89,331.40 154.31,329.65 156.09,315.88" stroke="#6C9099" stroke-width="0.35" stroke-linejoin="round" fill="#D8EBEC"/>
+<polyline points="169.46,115.42 169.46,115.42 170.35,116.71 181.56,108.95 181.56,108.95" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="101.16,127.44 101.16,127.44 100.04,125.83 88.91,133.53 88.91,133.53" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="101.16,127.44 101.16,127.44 100.04,125.83 88.91,133.53 88.91,133.53" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="128.92,144.70 128.92,144.70 129.81,145.99 125.79,148.78 125.79,148.78" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="208.64,158.83 208.64,158.83 210.33,157.66 207.45,153.50 207.45,153.50" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="208.64,158.83 208.64,158.83 210.33,157.66 207.45,153.50 207.45,153.50" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="179.36,165.73 179.36,165.73 181.26,164.42 181.90,165.34 181.90,165.34" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="179.36,165.73 179.36,165.73 181.26,164.42 181.90,165.34 181.90,165.34" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="258.80,171.54 258.80,171.54 257.14,172.69 255.82,170.79 255.82,170.79" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 148.41,186.90 152.92,183.78 152.92,183.78" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 148.41,186.90 152.92,183.78 152.92,183.78" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="220.88,192.32 220.88,192.32 222.07,194.03 228.30,189.71 228.30,189.71" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="90.50,199.89 90.50,199.89 89.51,198.45 82.15,203.55 82.15,203.55" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="90.50,199.89 90.50,199.89 89.51,198.45 82.15,203.55 82.15,203.55" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="113.68,208.77 113.68,208.77 115.04,210.72 109.12,214.82 109.12,214.82" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="113.68,208.77 113.68,208.77 115.04,210.72 109.12,214.82 109.12,214.82" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 161.25,229.15 156.73,232.28 156.73,232.28" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 161.25,229.15 156.73,232.28 156.73,232.28" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="200.59,292.12 200.59,292.12 201.49,293.42 210.49,287.18 210.49,287.18" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="200.59,292.12 200.59,292.12 201.49,293.42 210.49,287.18 210.49,287.18" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="134.62,279.42 134.62,279.42 136.16,281.64 131.81,284.65 131.81,284.65" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="134.62,279.42 134.62,279.42 136.16,281.64 131.81,284.65 131.81,284.65" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="240.41,308.34 240.41,308.34 238.92,306.20 247.82,300.04 247.82,300.04" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="142.82,303.54 142.82,303.54 144.10,305.40 146.67,303.62 146.67,303.62" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="250.12,324.12 250.12,324.12 251.34,325.89 260.06,319.85 260.06,319.85" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="250.12,324.12 250.12,324.12 251.34,325.89 260.06,319.85 260.06,319.85" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="158.12,322.14 158.12,322.14 159.59,324.25 162.43,322.28 162.43,322.28" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="169.46,115.42 169.46,115.42 161.96,104.59 161.96,104.59 160.92,103.09 159.28,104.22 149.54,102.45 145.55,96.70 133.03,94.42 133.00,95.00 133.00,95.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 134.36,170.13 128.61,174.11 129.00,174.00 129.00,174.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 59.95,185.78 59.95,185.78 58.37,186.86 58.66,187.28 51.70,186.01 51.13,185.19 51.00,185.00 51.00,185.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="220.88,192.32 220.88,192.32 218.72,193.82 218.72,193.82 217.18,194.88 216.90,194.47 212.35,187.89 202.61,186.12 203.00,186.00 203.00,186.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="258.80,171.54 258.80,171.54 263.46,168.31 263.46,168.31 265.79,166.70 276.92,168.73 277.74,168.16 278.00,168.00 278.00,168.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 162.35,231.63 165.69,236.46 165.69,236.46 167.19,238.62 172.32,246.02 172.00,246.00 172.00,246.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 284.67,227.21 284.67,227.21 282.96,228.40 283.25,228.81 280.47,244.11 292.99,262.20 301.34,263.72 309.56,258.03 309.00,258.00 309.00,258.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="240.41,308.34 240.41,308.34 239.99,308.63 237.40,304.88 237.40,304.88 236.58,303.69 233.73,299.58 223.99,297.81 219.06,301.23 219.00,301.00 219.00,301.00" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 174.08,173.03 145.62,131.93 152.19,127.37 153.79,126.27 153.79,126.27 169.46,115.42 169.46,115.42" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 137.91,198.08 96.35,138.07 104.57,132.37 103.33,130.58 103.33,130.58 101.16,127.44 101.16,127.44" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 209.82,186.00 245.17,161.52 244.76,161.80 243.71,160.30 243.71,160.30 235.08,147.83 235.08,147.83" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 128.04,157.48 134.61,152.93 133.71,151.62 133.71,151.62 128.92,144.70 128.92,144.70" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 172.63,184.99 204.69,162.79 204.12,161.96 205.20,161.21 205.20,161.21 208.64,158.83 208.64,158.83" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 176.55,171.33 174.84,168.86 176.24,167.89 176.24,167.89 179.36,165.73 179.36,165.73" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 210.39,186.82 250.67,158.92 251.24,159.75 250.83,160.03 251.90,161.58 251.90,161.58 258.80,171.54 258.80,171.54" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 129.74,159.95 83.70,191.83 80.29,186.89 79.32,185.49 79.32,185.49 73.17,176.62 73.17,176.62" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 209.94,177.40 214.50,183.97 215.81,185.88 215.81,185.88 220.47,192.61 220.88,192.32 220.88,192.32" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 136.26,199.22 125.45,183.60 94.20,205.23 92.50,202.77 91.51,201.34 91.51,201.34 90.50,199.89 90.50,199.89" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 225.19,208.20 251.50,189.98 279.96,231.09 283.25,228.81 282.96,228.40 284.67,227.21 284.67,227.21 287.90,224.98 287.90,224.98" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 131.33,202.64 128.48,198.53 126.82,199.68 126.82,199.68 113.68,208.77 113.68,208.77" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 225.19,208.20 237.52,199.66 238.50,201.08 238.50,201.08 248.90,216.10 248.90,216.10" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 148.41,211.49 154.67,220.53 155.99,222.44 155.99,222.44 162.35,231.63 162.76,231.35 162.76,231.35" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.33,208.45 192.11,188.53 209.75,214.01 179.34,235.08 208.94,277.83 196.61,286.37 197.72,287.98 197.72,287.98 200.59,292.12 200.59,292.12" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 103.89,250.83 122.67,277.96 130.07,272.84 131.07,274.28 131.07,274.28 134.62,279.42 134.62,279.42" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 267.31,269.03 230.32,294.65 236.58,303.69 237.40,304.88 237.40,304.88 239.99,308.63 240.41,308.34 240.41,308.34" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 97.31,255.39 131.46,304.72 139.69,299.02 140.94,300.84 140.94,300.84 142.82,303.54 142.82,303.54" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 258.77,256.70 261.24,254.99 288.00,293.63 248.53,320.96 248.12,321.24 248.99,322.50 248.99,322.50 250.12,324.12 250.12,324.12" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 97.31,255.39 148.54,329.38 153.48,325.96 153.19,325.55 155.00,324.30 155.00,324.30 158.12,322.14 158.12,322.14" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round" fill="none"/>
+<polyline points="169.46,115.42 169.46,115.42 170.35,116.71 181.56,108.95 181.56,108.95" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="101.16,127.44 101.16,127.44 100.04,125.83 88.91,133.53 88.91,133.53" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="101.16,127.44 101.16,127.44 100.04,125.83 88.91,133.53 88.91,133.53" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="235.08,147.83 235.08,147.83 236.73,146.68 230.64,137.88 230.64,137.88" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="128.92,144.70 128.92,144.70 129.81,145.99 125.79,148.78 125.79,148.78" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="208.64,158.83 208.64,158.83 210.33,157.66 207.45,153.50 207.45,153.50" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="208.64,158.83 208.64,158.83 210.33,157.66 207.45,153.50 207.45,153.50" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="179.36,165.73 179.36,165.73 181.26,164.42 181.90,165.34 181.90,165.34" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="179.36,165.73 179.36,165.73 181.26,164.42 181.90,165.34 181.90,165.34" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="258.80,171.54 258.80,171.54 257.14,172.69 255.82,170.79 255.82,170.79" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 74.66,178.77 81.68,173.91 81.68,173.91" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 148.41,186.90 152.92,183.78 152.92,183.78" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 148.41,186.90 152.92,183.78 152.92,183.78" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="220.88,192.32 220.88,192.32 222.07,194.03 228.30,189.71 228.30,189.71" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="90.50,199.89 90.50,199.89 89.51,198.45 82.15,203.55 82.15,203.55" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="90.50,199.89 90.50,199.89 89.51,198.45 82.15,203.55 82.15,203.55" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 289.79,223.67 277.16,205.42 277.16,205.42" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="113.68,208.77 113.68,208.77 115.04,210.72 109.12,214.82 109.12,214.82" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="113.68,208.77 113.68,208.77 115.04,210.72 109.12,214.82 109.12,214.82" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="248.90,216.10 248.90,216.10 250.52,214.98 254.86,221.24 254.86,221.24" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 161.25,229.15 156.73,232.28 156.73,232.28" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 161.25,229.15 156.73,232.28 156.73,232.28" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="200.59,292.12 200.59,292.12 201.49,293.42 210.49,287.18 210.49,287.18" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="200.59,292.12 200.59,292.12 201.49,293.42 210.49,287.18 210.49,287.18" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="134.62,279.42 134.62,279.42 136.16,281.64 131.81,284.65 131.81,284.65" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="134.62,279.42 134.62,279.42 136.16,281.64 131.81,284.65 131.81,284.65" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="240.41,308.34 240.41,308.34 238.92,306.20 247.82,300.04 247.82,300.04" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="142.82,303.54 142.82,303.54 144.10,305.40 146.67,303.62 146.67,303.62" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="250.12,324.12 250.12,324.12 251.34,325.89 260.06,319.85 260.06,319.85" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="250.12,324.12 250.12,324.12 251.34,325.89 260.06,319.85 260.06,319.85" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="158.12,322.14 158.12,322.14 159.59,324.25 162.43,322.28 162.43,322.28" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="169.46,115.42 169.46,115.42 161.96,104.59 161.96,104.59 160.92,103.09 159.28,104.22 149.54,102.45 145.55,96.70 133.03,94.42 133.00,95.00 133.00,95.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 134.36,170.13 128.61,174.11 129.00,174.00 129.00,174.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="73.17,176.62 73.17,176.62 59.95,185.78 59.95,185.78 58.37,186.86 58.66,187.28 51.70,186.01 51.13,185.19 51.00,185.00 51.00,185.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="220.88,192.32 220.88,192.32 218.72,193.82 218.72,193.82 217.18,194.88 216.90,194.47 212.35,187.89 202.61,186.12 203.00,186.00 203.00,186.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="258.80,171.54 258.80,171.54 263.46,168.31 263.46,168.31 265.79,166.70 276.92,168.73 277.74,168.16 278.00,168.00 278.00,168.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="162.76,231.35 162.76,231.35 162.35,231.63 165.69,236.46 165.69,236.46 167.19,238.62 172.32,246.02 172.00,246.00 172.00,246.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="287.90,224.98 287.90,224.98 284.67,227.21 284.67,227.21 282.96,228.40 283.25,228.81 280.47,244.11 292.99,262.20 301.34,263.72 309.56,258.03 309.00,258.00 309.00,258.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="240.41,308.34 240.41,308.34 239.99,308.63 237.40,304.88 237.40,304.88 236.58,303.69 233.73,299.58 223.99,297.81 219.06,301.23 219.00,301.00 219.00,301.00" stroke="#B44616" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 174.08,173.03 145.62,131.93 152.19,127.37 153.79,126.27 153.79,126.27 169.46,115.42 169.46,115.42" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 137.91,198.08 96.35,138.07 104.57,132.37 103.33,130.58 103.33,130.58 101.16,127.44 101.16,127.44" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 209.82,186.00 245.17,161.52 244.76,161.80 243.71,160.30 243.71,160.30 235.08,147.83 235.08,147.83" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 128.04,157.48 134.61,152.93 133.71,151.62 133.71,151.62 128.92,144.70 128.92,144.70" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 172.63,184.99 204.69,162.79 204.12,161.96 205.20,161.21 205.20,161.21 208.64,158.83 208.64,158.83" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 165.86,178.73 165.86,178.73 167.50,177.59 176.55,171.33 174.84,168.86 176.24,167.89 176.24,167.89 179.36,165.73 179.36,165.73" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 210.39,186.82 250.67,158.92 251.24,159.75 250.83,160.03 251.90,161.58 251.90,161.58 258.80,171.54 258.80,171.54" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 137.85,171.65 137.85,171.65 137.15,170.63 129.74,159.95 83.70,191.83 80.29,186.89 79.32,185.49 79.32,185.49 73.17,176.62 73.17,176.62" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 209.94,177.40 214.50,183.97 215.81,185.88 215.81,185.88 220.47,192.61 220.88,192.32 220.88,192.32" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 136.26,199.22 125.45,183.60 94.20,205.23 92.50,202.77 91.51,201.34 91.51,201.34 90.50,199.89 90.50,199.89" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 225.19,208.20 251.50,189.98 279.96,231.09 283.25,228.81 282.96,228.40 284.67,227.21 284.67,227.21 287.90,224.98 287.90,224.98" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 143.67,194.09 143.67,194.09 142.02,195.24 131.33,202.64 128.48,198.53 126.82,199.68 126.82,199.68 113.68,208.77 113.68,208.77" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 225.19,208.20 237.52,199.66 238.50,201.08 238.50,201.08 248.90,216.10 248.90,216.10" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 148.41,211.49 154.67,220.53 155.99,222.44 155.99,222.44 162.35,231.63 162.76,231.35 162.76,231.35" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.33,208.45 192.11,188.53 209.75,214.01 179.34,235.08 208.94,277.83 196.61,286.37 197.72,287.98 197.72,287.98 200.59,292.12 200.59,292.12" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 103.89,250.83 122.67,277.96 130.07,272.84 131.07,274.28 131.07,274.28 134.62,279.42 134.62,279.42" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 267.31,269.03 230.32,294.65 236.58,303.69 237.40,304.88 237.40,304.88 239.99,308.63 240.41,308.34 240.41,308.34" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 97.31,255.39 131.46,304.72 139.69,299.02 140.94,300.84 140.94,300.84 142.82,303.54 142.82,303.54" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 205.83,180.24 258.77,256.70 261.24,254.99 288.00,293.63 248.53,320.96 248.12,321.24 248.99,322.50 248.99,322.50 250.12,324.12 250.12,324.12" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="150.24,189.54 150.24,189.54 158.99,202.19 158.99,202.19 159.92,203.52 163.90,209.28 97.31,255.39 148.54,329.38 153.48,325.96 153.19,325.55 155.00,324.30 155.00,324.30 158.12,322.14 158.12,322.14" stroke="#186695" stroke-width="0.75" stroke-linejoin="round" fill="none"/>
+<polyline points="167.36,113.32 171.56,113.32 171.56,117.52 167.36,117.52 167.36,113.32" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="167.81,113.77 171.11,113.77 171.11,117.07 167.81,117.07 167.81,113.77" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="181.56" cy="108.95" r="1.6" fill="#FFFFFF"/>
+<circle cx="181.56" cy="108.95" r="1.15" fill="#B44616"/>
+<circle cx="181.56" cy="108.95" r="0.56" fill="#FFFFFF"/>
+<polyline points="99.06,125.34 103.26,125.34 103.26,129.54 99.06,129.54 99.06,125.34" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="99.51,125.79 102.81,125.79 102.81,129.09 99.51,129.09 99.51,125.79" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="88.91" cy="133.53" r="1.6" fill="#FFFFFF"/>
+<circle cx="88.91" cy="133.53" r="1.15" fill="#B44616"/>
+<circle cx="88.91" cy="133.53" r="0.56" fill="#FFFFFF"/>
+<polyline points="232.98,145.73 237.18,145.73 237.18,149.93 232.98,149.93 232.98,145.73" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="233.43,146.18 236.73,146.18 236.73,149.48 233.43,149.48 233.43,146.18" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="230.64" cy="137.88" r="1.6" fill="#FFFFFF"/>
+<circle cx="230.64" cy="137.88" r="1.15" fill="#B44616"/>
+<circle cx="230.64" cy="137.88" r="0.56" fill="#FFFFFF"/>
+<polyline points="126.82,142.60 131.02,142.60 131.02,146.80 126.82,146.80 126.82,142.60" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="127.27,143.05 130.57,143.05 130.57,146.35 127.27,146.35 127.27,143.05" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="125.79" cy="148.78" r="1.6" fill="#FFFFFF"/>
+<circle cx="125.79" cy="148.78" r="1.15" fill="#B44616"/>
+<circle cx="125.79" cy="148.78" r="0.56" fill="#FFFFFF"/>
+<polyline points="206.54,156.73 210.74,156.73 210.74,160.93 206.54,160.93 206.54,156.73" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="206.99,157.18 210.29,157.18 210.29,160.48 206.99,160.48 206.99,157.18" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="207.45" cy="153.5" r="1.6" fill="#FFFFFF"/>
+<circle cx="207.45" cy="153.5" r="1.15" fill="#B44616"/>
+<circle cx="207.45" cy="153.5" r="0.56" fill="#FFFFFF"/>
+<polyline points="177.26,163.63 181.46,163.63 181.46,167.83 177.26,167.83 177.26,163.63" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="177.71,164.08 181.01,164.08 181.01,167.38 177.71,167.38 177.71,164.08" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="181.9" cy="165.34" r="1.6" fill="#FFFFFF"/>
+<circle cx="181.9" cy="165.34" r="1.15" fill="#B44616"/>
+<circle cx="181.9" cy="165.34" r="0.56" fill="#FFFFFF"/>
+<polyline points="256.70,169.44 260.90,169.44 260.90,173.64 256.70,173.64 256.70,169.44" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="257.15,169.89 260.45,169.89 260.45,173.19 257.15,173.19 257.15,169.89" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="255.82" cy="170.79" r="1.6" fill="#FFFFFF"/>
+<circle cx="255.82" cy="170.79" r="1.15" fill="#B44616"/>
+<circle cx="255.82" cy="170.79" r="0.56" fill="#FFFFFF"/>
+<polyline points="71.07,174.52 75.27,174.52 75.27,178.72 71.07,178.72 71.07,174.52" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="71.52,174.97 74.82,174.97 74.82,178.27 71.52,178.27 71.52,174.97" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="81.68" cy="173.91" r="1.6" fill="#FFFFFF"/>
+<circle cx="81.68" cy="173.91" r="1.15" fill="#B44616"/>
+<circle cx="81.68" cy="173.91" r="0.56" fill="#FFFFFF"/>
+<polyline points="148.14,187.44 152.34,187.44 152.34,191.64 148.14,191.64 148.14,187.44" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="148.59,187.89 151.89,187.89 151.89,191.19 148.59,191.19 148.59,187.89" stroke="#00736E" stroke-width="0" stroke-linejoin="round" fill="#00736E"/>
+<circle cx="152.92000000000002" cy="183.78" r="1.6" fill="#FFFFFF"/>
+<circle cx="152.92000000000002" cy="183.78" r="1.15" fill="#B44616"/>
+<circle cx="152.92000000000002" cy="183.78" r="0.56" fill="#FFFFFF"/>
+<polyline points="218.78,190.22 222.98,190.22 222.98,194.42 218.78,194.42 218.78,190.22" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="219.23,190.67 222.53,190.67 222.53,193.97 219.23,193.97 219.23,190.67" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="228.3" cy="189.71" r="1.6" fill="#FFFFFF"/>
+<circle cx="228.3" cy="189.71" r="1.15" fill="#B44616"/>
+<circle cx="228.3" cy="189.71" r="0.56" fill="#FFFFFF"/>
+<polyline points="88.40,197.79 92.60,197.79 92.60,201.99 88.40,201.99 88.40,197.79" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="88.85,198.24 92.15,198.24 92.15,201.54 88.85,201.54 88.85,198.24" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="82.15" cy="203.55" r="1.6" fill="#FFFFFF"/>
+<circle cx="82.15" cy="203.55" r="1.15" fill="#B44616"/>
+<circle cx="82.15" cy="203.55" r="0.56" fill="#FFFFFF"/>
+<polyline points="285.80,222.88 290.00,222.88 290.00,227.08 285.80,227.08 285.80,222.88" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="286.25,223.33 289.55,223.33 289.55,226.63 286.25,226.63 286.25,223.33" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="277.15999999999997" cy="205.42" r="1.6" fill="#FFFFFF"/>
+<circle cx="277.15999999999997" cy="205.42" r="1.15" fill="#B44616"/>
+<circle cx="277.15999999999997" cy="205.42" r="0.56" fill="#FFFFFF"/>
+<polyline points="111.58,206.67 115.78,206.67 115.78,210.87 111.58,210.87 111.58,206.67" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="112.03,207.12 115.33,207.12 115.33,210.42 112.03,210.42 112.03,207.12" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="109.12" cy="214.82" r="1.6" fill="#FFFFFF"/>
+<circle cx="109.12" cy="214.82" r="1.15" fill="#B44616"/>
+<circle cx="109.12" cy="214.82" r="0.56" fill="#FFFFFF"/>
+<polyline points="246.80,214.00 251.00,214.00 251.00,218.20 246.80,218.20 246.80,214.00" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="247.25,214.45 250.55,214.45 250.55,217.75 247.25,217.75 247.25,214.45" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="254.86" cy="221.24" r="1.6" fill="#FFFFFF"/>
+<circle cx="254.86" cy="221.24" r="1.15" fill="#B44616"/>
+<circle cx="254.86" cy="221.24" r="0.56" fill="#FFFFFF"/>
+<polyline points="160.66,229.25 164.86,229.25 164.86,233.45 160.66,233.45 160.66,229.25" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="161.11,229.70 164.41,229.70 164.41,233.00 161.11,233.00 161.11,229.70" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="156.73" cy="232.28" r="1.6" fill="#FFFFFF"/>
+<circle cx="156.73" cy="232.28" r="1.15" fill="#B44616"/>
+<circle cx="156.73" cy="232.28" r="0.56" fill="#FFFFFF"/>
+<polyline points="198.49,290.02 202.69,290.02 202.69,294.22 198.49,294.22 198.49,290.02" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="198.94,290.47 202.24,290.47 202.24,293.77 198.94,293.77 198.94,290.47" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="210.49" cy="287.18" r="1.6" fill="#FFFFFF"/>
+<circle cx="210.49" cy="287.18" r="1.15" fill="#B44616"/>
+<circle cx="210.49" cy="287.18" r="0.56" fill="#FFFFFF"/>
+<polyline points="132.52,277.32 136.72,277.32 136.72,281.52 132.52,281.52 132.52,277.32" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="132.97,277.77 136.27,277.77 136.27,281.07 132.97,281.07 132.97,277.77" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="131.81" cy="284.65" r="1.6" fill="#FFFFFF"/>
+<circle cx="131.81" cy="284.65" r="1.15" fill="#B44616"/>
+<circle cx="131.81" cy="284.65" r="0.56" fill="#FFFFFF"/>
+<polyline points="238.31,306.24 242.51,306.24 242.51,310.44 238.31,310.44 238.31,306.24" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="238.76,306.69 242.06,306.69 242.06,309.99 238.76,309.99 238.76,306.69" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="247.82" cy="300.04" r="1.6" fill="#FFFFFF"/>
+<circle cx="247.82" cy="300.04" r="1.15" fill="#B44616"/>
+<circle cx="247.82" cy="300.04" r="0.56" fill="#FFFFFF"/>
+<polyline points="140.72,301.44 144.92,301.44 144.92,305.64 140.72,305.64 140.72,301.44" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="141.17,301.89 144.47,301.89 144.47,305.19 141.17,305.19 141.17,301.89" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="146.67000000000002" cy="303.62" r="1.6" fill="#FFFFFF"/>
+<circle cx="146.67000000000002" cy="303.62" r="1.15" fill="#B44616"/>
+<circle cx="146.67000000000002" cy="303.62" r="0.56" fill="#FFFFFF"/>
+<polyline points="248.02,322.02 252.22,322.02 252.22,326.22 248.02,326.22 248.02,322.02" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="248.47,322.47 251.77,322.47 251.77,325.77 248.47,325.77 248.47,322.47" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="260.06" cy="319.85" r="1.6" fill="#FFFFFF"/>
+<circle cx="260.06" cy="319.85" r="1.15" fill="#B44616"/>
+<circle cx="260.06" cy="319.85" r="0.56" fill="#FFFFFF"/>
+<polyline points="156.02,320.04 160.22,320.04 160.22,324.24 156.02,324.24 156.02,320.04" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF"/>
+<polyline points="156.47,320.49 159.77,320.49 159.77,323.79 156.47,323.79 156.47,320.49" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<circle cx="162.43" cy="322.28" r="1.6" fill="#FFFFFF"/>
+<circle cx="162.43" cy="322.28" r="1.15" fill="#B44616"/>
+<circle cx="162.43" cy="322.28" r="0.56" fill="#FFFFFF"/>
+<circle cx="133.0" cy="95.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="133.0" cy="95.0" r="2" fill="#B44616"/>
+<circle cx="133.0" cy="95.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="129.0" cy="174.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="129.0" cy="174.0" r="2" fill="#B44616"/>
+<circle cx="129.0" cy="174.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="51.0" cy="185.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="51.0" cy="185.0" r="2" fill="#B44616"/>
+<circle cx="51.0" cy="185.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="203.0" cy="186.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="203.0" cy="186.0" r="2" fill="#B44616"/>
+<circle cx="203.0" cy="186.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="278.0" cy="168.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="278.0" cy="168.0" r="2" fill="#B44616"/>
+<circle cx="278.0" cy="168.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="172.0" cy="246.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="172.0" cy="246.0" r="2" fill="#B44616"/>
+<circle cx="172.0" cy="246.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="309.0" cy="258.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="309.0" cy="258.0" r="2" fill="#B44616"/>
+<circle cx="309.0" cy="258.0" r="0.7" fill="#FFFFFF"/>
+<circle cx="219.0" cy="301.0" r="2.5" fill="#FFFFFF"/>
+<circle cx="219.0" cy="301.0" r="2" fill="#B44616"/>
+<circle cx="219.0" cy="301.0" r="0.7" fill="#FFFFFF"/>
+<polyline points="134.88,94.33 150.30,88.80" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="136.00,85.60 164.60,85.60 164.60,92.00 136.00,92.00 136.00,85.60" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="150.3" y="90.08" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP01  /  CU-40</text>
+<polyline points="130.79,173.10 151.30,162.80" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="137.00,159.60 165.60,159.60 165.60,166.00 137.00,166.00 137.00,159.60" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="151.3" y="164.08" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP02  /  CU-41</text>
+<polyline points="51.00,187.00 51.00,191.20" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="36.70,188.00 65.30,188.00 65.30,194.40 36.70,194.40 36.70,188.00" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="51.0" y="192.48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP03  /  CU-42</text>
+<polyline points="203.00,184.00 203.00,174.80" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="188.70,171.60 217.30,171.60 217.30,178.00 188.70,178.00 188.70,171.60" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="203.0" y="176.08" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP04  /  CU-43</text>
+<polyline points="279.88,168.67 295.30,174.20" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="281.00,171.00 309.60,171.00 309.60,177.40 281.00,177.40 281.00,171.00" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="295.3" y="175.48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP05  /  CU-44</text>
+<polyline points="170.12,246.67 154.70,252.20" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="140.40,249.00 169.00,249.00 169.00,255.40 140.40,255.40 140.40,249.00" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="154.7" y="253.48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP06  /  CU-45</text>
+<polyline points="310.88,258.67 326.30,264.20" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="312.00,261.00 340.60,261.00 340.60,267.40 312.00,267.40 312.00,261.00" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="326.3" y="265.47999999999996" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP07  /  CU-46</text>
+<polyline points="217.12,301.67 201.70,307.20" stroke="#B44616" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="187.40,304.00 216.00,304.00 216.00,310.40 187.40,310.40 187.40,304.00" stroke="#B44616" stroke-width="0" stroke-linejoin="round" fill="#B44616"/>
+<text x="201.7" y="308.47999999999996" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">AP08  /  CU-47</text>
+<polyline points="171.16,116.48 179.41,121.62" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="172.46,118.42 186.36,118.42 186.36,124.82 172.46,124.82 172.46,118.42" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="179.40929999999997" y="122.8986" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-01</text>
+<polyline points="102.85,126.38 111.11,121.24" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="104.16,118.04 118.06,118.04 118.06,124.44 104.16,124.44 104.16,118.04" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="111.10510000000001" y="122.5211" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-02</text>
+<polyline points="236.78,146.77 245.03,141.63" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="238.08,138.43 251.98,138.43 251.98,144.83 238.08,144.83 238.08,138.43" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="245.02929999999998" y="142.90640000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-03</text>
+<polyline points="130.62,143.65 138.87,138.50" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="131.92,135.30 145.82,135.30 145.82,141.70 131.92,141.70 131.92,135.30" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="138.8713" y="139.78480000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-04</text>
+<polyline points="210.34,159.89 218.59,165.03" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="211.64,161.83 225.54,161.83 225.54,168.23 211.64,168.23 211.64,161.83" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="218.59349999999998" y="166.31339999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-05</text>
+<polyline points="181.01,164.60 191.31,157.53" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="184.36,154.33 198.26,154.33 198.26,160.73 184.36,160.73 184.36,154.33" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="191.3114" y="158.80960000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-06</text>
+<polyline points="260.50,172.60 268.75,177.74" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="261.80,174.54 275.70,174.54 275.70,180.94 261.80,180.94 261.80,174.54" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="268.7483" y="179.02149999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-07</text>
+<polyline points="71.48,175.56 63.22,170.42" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="56.27,167.22 70.17,167.22 70.17,173.62 56.27,173.62 56.27,167.22" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="63.2231" y="171.6969" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-08</text>
+<polyline points="152.24,189.54 163.89,189.54" stroke="#00736E" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="155.24,186.34 172.54,186.34 172.54,192.74 155.24,192.74 155.24,186.34" stroke="#00736E" stroke-width="0" stroke-linejoin="round" fill="#00736E"/>
+<text x="163.8889" y="190.824" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">MDF-09</text>
+<polyline points="222.49,191.12 235.83,181.12" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="228.88,177.92 242.78,177.92 242.78,184.32 228.88,184.32 228.88,177.92" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="235.8344" y="182.4009" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-10</text>
+<polyline points="92.15,201.02 102.45,208.09" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="95.50,204.89 109.40,204.89 109.40,211.29 95.50,211.29 95.50,204.89" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="102.4543" y="209.3697" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-11</text>
+<polyline points="289.59,226.04 297.85,231.18" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="290.90,227.98 304.80,227.98 304.80,234.38 290.90,234.38 290.90,227.98" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="297.8458" y="232.4615" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-12</text>
+<polyline points="115.38,209.83 123.63,214.97" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="116.68,211.77 130.58,211.77 130.58,218.17 116.68,218.17 116.68,211.77" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="123.6346" y="216.25379999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-13</text>
+<polyline points="250.50,217.30 263.85,227.30" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="256.90,224.10 270.80,224.10 270.80,230.50 256.90,230.50 256.90,224.10" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="263.8542" y="228.5788" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-14</text>
+<polyline points="164.46,230.29 172.71,225.15" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="165.76,221.95 179.66,221.95 179.66,228.35 165.76,228.35 165.76,221.95" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="172.71499999999997" y="226.4283" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-15</text>
+<polyline points="198.89,293.18 190.64,298.32" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="183.69,295.12 197.59,295.12 197.59,301.52 183.69,301.52 183.69,295.12" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="190.64100000000002" y="299.60409999999996" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-16</text>
+<polyline points="136.32,280.47 144.57,285.62" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="137.62,282.42 151.52,282.42 151.52,288.82 137.62,288.82 137.62,282.42" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="144.57479999999998" y="286.8973" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-17</text>
+<polyline points="242.41,308.34 250.36,308.34" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="243.41,305.14 257.31,305.14 257.31,311.54 243.41,311.54 243.41,305.14" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="250.3555" y="309.6232" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-18</text>
+<polyline points="144.51,302.49 152.77,297.34" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="145.82,294.14 159.72,294.14 159.72,300.54 145.82,300.54 145.82,294.14" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="152.7672" y="298.6248" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-19</text>
+<polyline points="251.81,325.18 260.06,330.32" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="253.12,327.12 267.01,327.12 267.01,333.52 253.12,333.52 253.12,327.12" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="260.065" y="331.60209999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-20</text>
+<polyline points="159.82,321.08 168.07,315.94" stroke="#112E44" stroke-width="0.32" stroke-linejoin="round" fill="none"/>
+<polyline points="161.12,312.74 175.02,312.74 175.02,319.14 161.12,319.14 161.12,312.74" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="168.0742" y="317.2177" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#FFFFFF" text-anchor="middle">FO-21</text>
+<text x="32" y="59" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="4" fill="#112E44" text-anchor="middle">N</text>
+<polyline points="32.00,61.00 29.00,74.00 32.00,71.00 35.00,74.00 32.00,61.00" stroke="#112E44" stroke-width="0.2" stroke-linejoin="round" fill="#112E44"/>
+<text x="32" y="359" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.2" fill="#425F6F" text-anchor="start">UTM 32N    /    EPSG:32632</text>
+<polyline points="32.00,366.00 42.00,366.00 42.00,368.00 32.00,368.00 32.00,366.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<polyline points="42.00,366.00 52.00,366.00 52.00,368.00 42.00,368.00 42.00,366.00" stroke="#A8BDC3" stroke-width="0" stroke-linejoin="round" fill="#A8BDC3"/>
+<polyline points="52.00,366.00 62.00,366.00 62.00,368.00 52.00,368.00 52.00,366.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<polyline points="62.00,366.00 72.00,366.00 72.00,368.00 62.00,368.00 62.00,366.00" stroke="#A8BDC3" stroke-width="0" stroke-linejoin="round" fill="#A8BDC3"/>
+<polyline points="72.00,366.00 82.00,366.00 82.00,368.00 72.00,368.00 72.00,366.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="32" y="374" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="middle">0</text>
+<text x="42" y="374" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="middle">10</text>
+<text x="52" y="374" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="middle">20</text>
+<text x="82" y="374" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="middle">50 m</text>
+<text x="32" y="380" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.1" fill="#425F6F" text-anchor="start">1 / 1 000 sur A2 à 100 %</text>
+<polyline points="305.00,352.80 314.00,352.80" stroke="#186695" stroke-width="0.9" stroke-linejoin="round" fill="none"/>
+<text x="317" y="354" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="start">Fibre OS2 • tracés partagés</text>
+<polyline points="305.00,359.80 314.00,359.80" stroke="#B44616" stroke-width="0.9" stroke-linejoin="round" fill="none"/>
+<text x="317" y="361" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="start">Cuivre Cat. 6A • PoE</text>
+<polyline points="308.00,365.30 311.00,365.30 311.00,368.30 308.00,368.30 308.00,365.30" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="317" y="368" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="start">Baie RDC • IDF ou MDF</text>
+<circle cx="309.5" cy="373.8" r="1.6" fill="#B44616"/>
+<circle cx="309.5" cy="373.8" r="0.75" fill="#FFFFFF"/>
+<text x="317" y="375" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.4" fill="#112E44" text-anchor="start">AP intérieur • étages superposés</text>
+<text x="406" y="48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="6.4" fill="#112E44" text-anchor="start">Distribution optique et cuivre</text>
+<text x="406" y="56" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.85" fill="#425F6F" text-anchor="start">UniFi C à W • port du cœur B vers le port 9 de chaque SW.</text>
+<text x="406" y="62" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.85" fill="#425F6F" text-anchor="start">Colonnes CU • repère et longueur fixe avec réserve, en mètres.</text>
+<polyline points="406.00,68.00 583.00,68.00 583.00,76.00 406.00,76.00 406.00,68.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="408" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">BÂT.</text>
+<text x="422" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">UNIFI</text>
+<text x="437" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">PORT B</text>
+<text x="454" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CÂBLE</text>
+<text x="475" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">FO, m</text>
+<text x="495" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CU  /  RDC</text>
+<text x="525" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CU  /  R+1</text>
+<text x="555" y="73.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CU  /  R+2</text>
+<polyline points="406.00,262.00 583.00,262.00 583.00,270.00 406.00,270.00 406.00,262.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="409" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">AP</text>
+<text x="429" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">BAIE</text>
+<text x="456" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">PORT</text>
+<text x="486" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CÂBLE</text>
+<text x="516" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">FIXE, m</text>
+<text x="546" y="267.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.3" fill="#FFFFFF" text-anchor="start">CANAL, m</text>
+<polyline points="406.00,76.00 583.00,76.00 583.00,83.70 406.00,83.70 406.00,76.00" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">01</text>
+<text x="422" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">C</text>
+<text x="437" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">2</text>
+<text x="454" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-01</text>
+<text x="475" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">132,7</text>
+<text x="495" y="81.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">01   /   21,9</text>
+<text x="408" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">02</text>
+<text x="422" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">D</text>
+<text x="437" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">3</text>
+<text x="454" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-02</text>
+<text x="475" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">128,5</text>
+<text x="495" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">02   /   22,2</text>
+<text x="525" y="89.3" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">03   /   26,1</text>
+<polyline points="406.00,91.40 583.00,91.40 583.00,99.10 406.00,99.10 406.00,91.40" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">03</text>
+<text x="422" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">E</text>
+<text x="437" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">4</text>
+<text x="454" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-03</text>
+<text x="475" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">169,0</text>
+<text x="495" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">04   /   19,2</text>
+<text x="525" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">05   /   23,4</text>
+<text x="555" y="97.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">06   /   27,6</text>
+<text x="408" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">04</text>
+<text x="422" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">F</text>
+<text x="437" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">5</text>
+<text x="454" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-04</text>
+<text x="475" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">79,2</text>
+<text x="495" y="104.69999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">07   /   12,3</text>
+<polyline points="406.00,106.80 583.00,106.80 583.00,114.50 406.00,114.50 406.00,106.80" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">05</text>
+<text x="422" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">G</text>
+<text x="437" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">6</text>
+<text x="454" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-05</text>
+<text x="475" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">98,6</text>
+<text x="495" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">08   /   13,0</text>
+<text x="525" y="112.39999999999999" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">09   /   18,0</text>
+<text x="408" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">06</text>
+<text x="422" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">H</text>
+<text x="437" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">7</text>
+<text x="454" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-06</text>
+<text x="475" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">61,9</text>
+<text x="495" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">10   /   9,0</text>
+<text x="525" y="120.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">11   /   13,1</text>
+<polyline points="406.00,122.20 583.00,122.20 583.00,129.90 406.00,129.90 406.00,122.20" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">07</text>
+<text x="422" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">I</text>
+<text x="437" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">8</text>
+<text x="454" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-07</text>
+<text x="475" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">174,2</text>
+<text x="495" y="127.8" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">12   /   10,0</text>
+<text x="408" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">08</text>
+<text x="422" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">J</text>
+<text x="437" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">9</text>
+<text x="454" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-08</text>
+<text x="475" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">135,4</text>
+<text x="495" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">13   /   17,5</text>
+<text x="525" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">14   /   21,5</text>
+<text x="555" y="135.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">15   /   25,5</text>
+<polyline points="406.00,137.60 583.00,137.60 583.00,145.30 406.00,145.30 406.00,137.60" stroke="#D8EBEC" stroke-width="0" stroke-linejoin="round" fill="#D8EBEC"/>
+<text x="408" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">09</text>
+<text x="422" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">K</text>
+<text x="437" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">10</text>
+<text x="454" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">DAC-09</text>
+<text x="475" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">local</text>
+<text x="495" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">16   /   14,8</text>
+<text x="525" y="143.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">17   /   19,4</text>
+<text x="408" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">10</text>
+<text x="422" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">L</text>
+<text x="437" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">11</text>
+<text x="454" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-10</text>
+<text x="475" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">123,3</text>
+<text x="495" y="150.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">18   /   15,8</text>
+<polyline points="406.00,153.00 583.00,153.00 583.00,160.70 406.00,160.70 406.00,153.00" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">11</text>
+<text x="422" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">M</text>
+<text x="437" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">12</text>
+<text x="454" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-11</text>
+<text x="475" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">103,9</text>
+<text x="495" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">19   /   17,0</text>
+<text x="525" y="158.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">20   /   21,9</text>
+<text x="408" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">12</text>
+<text x="422" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">N</text>
+<text x="437" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">13</text>
+<text x="454" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-12</text>
+<text x="475" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">230,9</text>
+<text x="495" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">21   /   32,1</text>
+<text x="525" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">22   /   36,0</text>
+<text x="555" y="166.29999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">23   /   39,8</text>
+<polyline points="406.00,168.40 583.00,168.40 583.00,176.10 406.00,176.10 406.00,168.40" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">13</text>
+<text x="422" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">O</text>
+<text x="437" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">14</text>
+<text x="454" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-13</text>
+<text x="475" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">67,6</text>
+<text x="495" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">24   /   15,7</text>
+<text x="525" y="174.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">25   /   20,7</text>
+<text x="408" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">14</text>
+<text x="422" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">P</text>
+<text x="437" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">15</text>
+<text x="454" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-14</text>
+<text x="475" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">170,5</text>
+<text x="495" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">26   /   15,7</text>
+<text x="525" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">27   /   19,4</text>
+<text x="555" y="181.70000000000002" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">28   /   23,1</text>
+<polyline points="406.00,183.80 583.00,183.80 583.00,191.50 406.00,191.50 406.00,183.80" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">15</text>
+<text x="422" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">Q</text>
+<text x="437" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">16</text>
+<text x="454" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-15</text>
+<text x="475" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">78,1</text>
+<text x="495" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">29   /   14,2</text>
+<text x="525" y="189.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">30   /   19,1</text>
+<text x="408" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">16</text>
+<text x="422" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">R</text>
+<text x="437" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">17</text>
+<text x="454" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-16</text>
+<text x="475" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">229,3</text>
+<text x="495" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">31   /   19,0</text>
+<text x="525" y="197.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">32   /   23,9</text>
+<polyline points="406.00,199.20 583.00,199.20 583.00,206.90 406.00,206.90 406.00,199.20" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">17</text>
+<text x="422" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">S</text>
+<text x="437" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">18</text>
+<text x="454" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-17</text>
+<text x="475" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">173,7</text>
+<text x="495" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">33   /   14,0</text>
+<text x="525" y="204.79999999999998" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">34   /   17,6</text>
+<text x="408" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">18</text>
+<text x="422" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">T</text>
+<text x="437" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">19</text>
+<text x="454" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-18</text>
+<text x="475" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">277,1</text>
+<text x="495" y="212.5" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">35   /   20,0</text>
+<polyline points="406.00,214.60 583.00,214.60 583.00,222.30 406.00,222.30 406.00,214.60" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">19</text>
+<text x="422" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">U</text>
+<text x="437" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">20</text>
+<text x="454" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-19</text>
+<text x="475" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">208,9</text>
+<text x="495" y="220.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">36   /   11,1</text>
+<text x="408" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">20</text>
+<text x="422" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">V</text>
+<text x="437" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">21</text>
+<text x="454" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-20</text>
+<text x="475" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">302,8</text>
+<text x="495" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">37   /   19,2</text>
+<text x="525" y="227.9" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">38   /   22,8</text>
+<polyline points="406.00,230.00 583.00,230.00 583.00,237.70 406.00,237.70 406.00,230.00" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="408" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#112E44" text-anchor="start">21</text>
+<text x="422" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">W</text>
+<text x="437" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">22</text>
+<text x="454" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.5" fill="#186695" text-anchor="start">FO-21</text>
+<text x="475" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#186695" text-anchor="start">237,2</text>
+<text x="495" y="235.6" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#112E44" text-anchor="start">39   /   11,8</text>
+<text x="406" y="246" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="5.8" fill="#112E44" text-anchor="start">Départs extérieurs</text>
+<text x="406" y="254" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.75" fill="#425F6F" text-anchor="start">Les huit U6 Mesh sont alimentés par câble depuis le bâtiment indiqué.</text>
+<polyline points="406.00,270.00 583.00,270.00 583.00,277.40 406.00,277.40 406.00,270.00" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="409" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP01</text>
+<text x="429" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-01</text>
+<text x="456" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-40</text>
+<text x="516" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">63,9</text>
+<text x="546" y="275.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">68,9</text>
+<text x="409" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP02</text>
+<text x="429" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">MDF-09</text>
+<text x="456" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-41</text>
+<text x="516" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">48,6</text>
+<text x="546" y="282.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">53,6</text>
+<polyline points="406.00,284.80 583.00,284.80 583.00,292.20 406.00,292.20 406.00,284.80" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="409" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP03</text>
+<text x="429" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-08</text>
+<text x="456" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-42</text>
+<text x="516" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">41,5</text>
+<text x="546" y="290.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">46,5</text>
+<text x="409" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP04</text>
+<text x="429" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-10</text>
+<text x="456" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-43</text>
+<text x="516" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">37,7</text>
+<text x="546" y="297.59999999999997" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">42,7</text>
+<polyline points="406.00,299.60 583.00,299.60 583.00,307.00 406.00,307.00 406.00,299.60" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="409" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP05</text>
+<text x="429" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-07</text>
+<text x="456" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-44</text>
+<text x="516" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">35,2</text>
+<text x="546" y="305.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">40,2</text>
+<text x="409" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP06</text>
+<text x="429" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-15</text>
+<text x="456" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-45</text>
+<text x="516" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">32,2</text>
+<text x="546" y="312.4" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">37,2</text>
+<polyline points="406.00,314.40 583.00,314.40 583.00,321.80 406.00,321.80 406.00,314.40" stroke="#F4F8F8" stroke-width="0" stroke-linejoin="round" fill="#F4F8F8"/>
+<text x="409" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP07</text>
+<text x="429" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-12</text>
+<text x="456" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-46</text>
+<text x="516" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">81,4</text>
+<text x="546" y="319.79999999999995" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">86,4</text>
+<text x="409" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">AP08</text>
+<text x="429" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">IDF-18</text>
+<text x="456" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">RJ45 4</text>
+<text x="486" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.55" fill="#B44616" text-anchor="start">CU-47</text>
+<text x="516" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">42,4</text>
+<text x="546" y="327.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.55" fill="#112E44" text-anchor="start">47,4</text>
+<polyline points="406.00,336.00 583.00,336.00 583.00,336.40 406.00,336.40 406.00,336.00" stroke="#00736E" stroke-width="0" stroke-linejoin="round" fill="#00736E"/>
+<text x="406" y="345" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="4.8" fill="#00736E" text-anchor="start">Hypothèses de lecture</text>
+<text x="406" y="352.0" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">FO-12 relie le cœur à IDF-12. Le numéro de fibre correspond</text>
+<text x="406" y="358.05" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">au bâtiment. Les lignes superposées suivent un même tracé.</text>
+<text x="406" y="364.1" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">Les points intérieurs se superposent en vue de dessus. Chaque étage</text>
+<text x="406" y="370.15" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">dispose d’un câble distinct. Les colonnes CU indiquent son numéro.</text>
+<text x="406" y="376.2" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">MDF-09 • DAC-28 relie A11 à B1. DAC-09 relie B10 à K9.</text>
+<text x="406" y="382.25" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.7" fill="#425F6F" text-anchor="start">A désigne la passerelle GW-09. Son port RJ45 9 dessert le WAN.</text>
+<polyline points="11.00,392.00 583.00,392.00 583.00,392.50 11.00,392.50 11.00,392.00" stroke="#112E44" stroke-width="0" stroke-linejoin="round" fill="#112E44"/>
+<text x="11" y="400" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="4.5" fill="#B44616" text-anchor="start">Scénario de travail • Aucune baie, gaine ni tranchée existante n’est attestée.</text>
+<text x="11" y="407" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.8" fill="#425F6F" text-anchor="start">Contrôler sur site les niveaux, obstacles, arbres, traversées, fourreaux et longueurs avant commande.</text>
+<text x="583" y="400" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="3.65" fill="#425F6F" text-anchor="end">Emprises © OpenStreetMap contributors    •    ODbL 1.0</text>
+<text x="583" y="407" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="3.5" fill="#425F6F" text-anchor="end">www.openstreetmap.org/copyright     /     FSB • repères du scénario B</text>
+</svg>

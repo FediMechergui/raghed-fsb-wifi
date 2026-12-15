@@ -1,0 +1,12 @@
+﻿Emprise ou axe;Surface (m²);Périmètre ou longueur (m);Origine ou limite
+Site OSM;64375.51;1012.6;Relation au site, contours cartographiques
+Emprises bâties cumulées;18459.31;2913.74;Union des 21 contours OSM
+Sol non bâti;45916.2;3926.34;Solde du site hors emprises
+Placettes;5583.58;1145.71;Scénario
+Cheminements et chaussées;10643.83;6603.35;Axes OSM et allées simulées
+Végétation proposée;5063.07;2114.64;Surfaces modélisées à confirmer
+Terrains sportifs;1309.06;213.96;Tracé OSM à actualiser
+Planchers bruts sur 39 plateaux;34689.18;;Même emprise à chaque étage
+Tracé enterré optique;;1350.31;Union des axes proposés hors bâtiment, hors génie civil
+Tracé enterré cuivre;;186.06;Union des axes proposés hors bâtiment, hors génie civil
+Tracé enterré cumulé sans doublon;;1526.11;Union des axes proposés hors bâtiment, hors génie civil

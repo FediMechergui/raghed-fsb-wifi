@@ -1,0 +1,17 @@
+.godot/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.exe
+*.msi
+*.pck
+.env
+.env.*
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+work/installer/verify-*/
+outputs/
+

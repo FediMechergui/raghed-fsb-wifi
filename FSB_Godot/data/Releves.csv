@@ -1,0 +1,25 @@
+﻿Point;Secteur;Est local (m);Sud local (m);Bande;Atténuation végétale;AP du modèle;Repère UniFi initial;RSSI simulé (dBm);RSSI terrain (dBm)
+P1;Cour entre les ailes du 16;-8;41;5 GHz;oui;AP07;16-AP-01;-61;à mesurer
+P2;Dégagement côté sud-ouest;-65;46;5 GHz;oui;AP06;15-AP-01;-34;à mesurer
+P3;Abords de la bibliothèque;-78;-34;5 GHz;oui;AP03;11-AP-01;-59;à mesurer
+P4;Placette près du 04;-62;-65;5 GHz;oui;AP02;04-AP-01;-50;à mesurer
+P5;Secteur nord;-54;-135;5 GHz;oui;AP01;02-AP-01;-58;à mesurer
+P6;Sorties des amphis;29;75;5 GHz;oui;AP08;16-AP-02;-53;à mesurer
+P1;Cour entre les ailes du 16;-8;41;5 GHz;non;AP07;16-AP-01;-56;à mesurer
+P2;Dégagement côté sud-ouest;-65;46;5 GHz;non;AP06;15-AP-01;-34;à mesurer
+P3;Abords de la bibliothèque;-78;-34;5 GHz;non;AP03;11-AP-01;-55;à mesurer
+P4;Placette près du 04;-62;-65;5 GHz;non;AP02;04-AP-01;-50;à mesurer
+P5;Secteur nord;-54;-135;5 GHz;non;AP01;02-AP-01;-56;à mesurer
+P6;Sorties des amphis;29;75;5 GHz;non;AP08;16-AP-02;-53;à mesurer
+P1;Cour entre les ailes du 16;-8;41;2,4 GHz;oui;AP07;16-AP-01;-54;à mesurer
+P2;Dégagement côté sud-ouest;-65;46;2,4 GHz;oui;AP06;15-AP-01;-27;à mesurer
+P3;Abords de la bibliothèque;-78;-34;2,4 GHz;oui;AP03;11-AP-01;-52;à mesurer
+P4;Placette près du 04;-62;-65;2,4 GHz;oui;AP02;04-AP-01;-43;à mesurer
+P5;Secteur nord;-54;-135;2,4 GHz;oui;AP01;02-AP-01;-51;à mesurer
+P6;Sorties des amphis;29;75;2,4 GHz;oui;AP08;16-AP-02;-46;à mesurer
+P1;Cour entre les ailes du 16;-8;41;2,4 GHz;non;AP07;16-AP-01;-49;à mesurer
+P2;Dégagement côté sud-ouest;-65;46;2,4 GHz;non;AP06;15-AP-01;-27;à mesurer
+P3;Abords de la bibliothèque;-78;-34;2,4 GHz;non;AP03;11-AP-01;-48;à mesurer
+P4;Placette près du 04;-62;-65;2,4 GHz;non;AP02;04-AP-01;-43;à mesurer
+P5;Secteur nord;-54;-135;2,4 GHz;non;AP01;02-AP-01;-49;à mesurer
+P6;Sorties des amphis;29;75;2,4 GHz;non;AP08;16-AP-02;-46;à mesurer

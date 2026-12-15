@@ -1,0 +1,9 @@
+﻿Scénario;Bande;Pertes végétales;Extérieurs (m²);≥ −67 dBm (m²);Part (%)
+A;5 GHz;oui;45904;20965;45,67
+A;5 GHz;non;45904;24273;52,88
+A;2,4 GHz;oui;45904;29821;64,96
+A;2,4 GHz;non;45904;33580;73,15
+B;5 GHz;oui;45904;31484;68,59
+B;5 GHz;non;45904;35100;76,46
+B;2,4 GHz;oui;45904;37675;82,07
+B;2,4 GHz;non;45904;39819;86,74

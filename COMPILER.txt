@@ -1,0 +1,5 @@
+RAGHED  /  APRÈS LES COURS
+Ouvrir FSB_Godot/project.godot avec Godot 4.8 et laisser finir l’importation. La scène se construit à l’exécution. F5 lance la partie.
+Les crédits et commandes figurent dans FSB_Godot/LISEZMOI.md et dans les notices des dossiers assets.
+Pour produire le jeu portable, installer les modèles d’exportation Godot 4.8. Exporter Windows Desktop vers outputs/Raghed.exe à la racine de cette archive décompressée. Pour le MSI, lancer python work/installer/raghed_msi.py --verify sous Windows x64 avec CPython 3.12. Le programme exporté se suffit à lui-même.
+Les fichiers du dossier work sont des outils de développement facultatifs. Les ressources sont déjà prêtes dans FSB_Godot. Pour régénérer la géométrie des visages à partir du portrait de Raghed, des deux atlas et des repères fournis, lancer work/sim/faces.py avec NumPy et SciPy depuis la racine. La mise à jour des repères avec measure_faces.py utilise Pillow, MediaPipe 0.10.32 et le modèle public face_landmarker.task placé dans work/heads. Le script score.py recrée la partition avec NumPy et soundfile.

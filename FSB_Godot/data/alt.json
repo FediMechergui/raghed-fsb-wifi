@@ -1,0 +1,58 @@
+[
+  {
+    "id": "AP01",
+    "x": -71,
+    "z": -123,
+    "label": "Place nord",
+    "unifi": "02-AP-01"
+  },
+  {
+    "id": "AP02",
+    "x": -75,
+    "z": -44,
+    "label": "Bibliothèque, façade ouest",
+    "unifi": "04-AP-01"
+  },
+  {
+    "id": "AP03",
+    "x": -153,
+    "z": -33,
+    "label": "Géologie, parvis ouest",
+    "unifi": "11-AP-01"
+  },
+  {
+    "id": "AP04",
+    "x": -1,
+    "z": -32,
+    "label": "Allée centrale",
+    "unifi": "10-AP-01"
+  },
+  {
+    "id": "AP05",
+    "x": 74,
+    "z": -50,
+    "label": "Passage 07–12",
+    "unifi": "12-AP-01"
+  },
+  {
+    "id": "AP06",
+    "x": -32,
+    "z": 28,
+    "label": "Parvis 15 et cour 16",
+    "unifi": "15-AP-01"
+  },
+  {
+    "id": "AP07",
+    "x": 105,
+    "z": 40,
+    "label": "Allée sud-est, hors T2",
+    "unifi": "16-AP-01"
+  },
+  {
+    "id": "AP08",
+    "x": 15,
+    "z": 83,
+    "label": "Entre les amphis",
+    "unifi": "16-AP-02"
+  }
+]

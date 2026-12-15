@@ -1,0 +1,25 @@
+﻿Lot;Modèle ou fonction;Quantité indicative;Unité;Portée du pilote
+Radio;U6-Pro;39;u;Essai de base, un par plateau
+Radio;U6-Mesh;8;u;Scénario B, accès filaire, IPX5 à confirmer pour le lieu
+Réseau;USW-Pro-8-PoE;21;u;1 par bâtiment
+Réseau;USW-Pro-Aggregation;1;u;AGG-09
+Réseau;UDM-Pro;1;u;GW-09 et UniFi Network
+Fibre;UACC-OM-SM-10G-D;40;modules;20 paires SFP+ duplex LC/UPC 1310 nm
+Fibre;UACC-DAC-SFP10-1M;2;u;MDF-09 uniquement
+Fibre;OS2 diélectrique 4 fibres;3182.8;m;20 coupes continues, réserve comprise, hors cordons
+Fibre;Jarretière duplex LC/UPC OS2 2 m;40;u;80 m au total
+Fibre;Tiroir central LC/UPC 96 fibres;1;u;80 positions utilisées, deux brins actifs et deux en attente par liaison
+Fibre;Tiroir distant LC/UPC 4 fibres;20;u;Un par IDF
+Fibre;Pigtails LC/UPC monomodes;160;brins;4 fibres × 2 extrémités × 20 liaisons, si épissurées
+Cuivre;Cat. 6A intérieur;764.4;m;Réserve incluse
+Cuivre;Cat. 6A pour conduit extérieur, blindé;382.9;m;Réserve incluse, contrôler feu et humidité
+Cuivre;Panneau RJ45 12 ports;21;u;Un par baie
+Cuivre;Terminaisons Cat. 6A;94;u;47 paires, adapter les traversées aux protections
+Cuivre;Cordons intérieurs 2 m;78;u;2 × 2 m par AP intérieur
+Cuivre;Cordons pour liaisons extérieures;40;m;5 m cumulés par lien, répartir entre raccords et protections
+Cuivre;ETH-SP-G2 ou équivalent à valider;16;u;2 par départ extérieur, dimensionnement électrique à étudier
+Infrastructure;Baie 24U au sol;1;u;MDF-09
+Infrastructure;Coffret 9U;20;u;IDF
+Infrastructure;Tablette support;21;u;Commutateur de bureau
+Infrastructure;Ensemble alimentation secourue et distribution;21;lots;Mesurer puissance et autonomie. Cible 15 à 30 min
+Infrastructure;Point de fixation extérieur;8;u;Mâts ou supports à vérifier

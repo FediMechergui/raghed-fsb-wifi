@@ -1,0 +1,35 @@
+﻿Appareil proposé en MDF-09;Modèle;Port;Type;Liaison;Autre appareil;Port distant;Équipement pour le lien;Repère UniFi local;Repère UniFi distant
+AGG-09;USW-Pro-Aggregation;1;SFP+;DAC-28;GW-09;11;DAC 1 m;B;A
+AGG-09;USW-Pro-Aggregation;2;SFP+;FO-01;SW-01;9;2 × UACC-OM-SM-10G-D;B;C
+AGG-09;USW-Pro-Aggregation;3;SFP+;FO-02;SW-02;9;2 × UACC-OM-SM-10G-D;B;D
+AGG-09;USW-Pro-Aggregation;4;SFP+;FO-03;SW-03;9;2 × UACC-OM-SM-10G-D;B;E
+AGG-09;USW-Pro-Aggregation;5;SFP+;FO-04;SW-04;9;2 × UACC-OM-SM-10G-D;B;F
+AGG-09;USW-Pro-Aggregation;6;SFP+;FO-05;SW-05;9;2 × UACC-OM-SM-10G-D;B;G
+AGG-09;USW-Pro-Aggregation;7;SFP+;FO-06;SW-06;9;2 × UACC-OM-SM-10G-D;B;H
+AGG-09;USW-Pro-Aggregation;8;SFP+;FO-07;SW-07;9;2 × UACC-OM-SM-10G-D;B;I
+AGG-09;USW-Pro-Aggregation;9;SFP+;FO-08;SW-08;9;2 × UACC-OM-SM-10G-D;B;J
+AGG-09;USW-Pro-Aggregation;10;SFP+;DAC-09;SW-09;9;DAC 1 m;B;K
+AGG-09;USW-Pro-Aggregation;11;SFP+;FO-10;SW-10;9;2 × UACC-OM-SM-10G-D;B;L
+AGG-09;USW-Pro-Aggregation;12;SFP+;FO-11;SW-11;9;2 × UACC-OM-SM-10G-D;B;M
+AGG-09;USW-Pro-Aggregation;13;SFP+;FO-12;SW-12;9;2 × UACC-OM-SM-10G-D;B;N
+AGG-09;USW-Pro-Aggregation;14;SFP+;FO-13;SW-13;9;2 × UACC-OM-SM-10G-D;B;O
+AGG-09;USW-Pro-Aggregation;15;SFP+;FO-14;SW-14;9;2 × UACC-OM-SM-10G-D;B;P
+AGG-09;USW-Pro-Aggregation;16;SFP+;FO-15;SW-15;9;2 × UACC-OM-SM-10G-D;B;Q
+AGG-09;USW-Pro-Aggregation;17;SFP+;FO-16;SW-16;9;2 × UACC-OM-SM-10G-D;B;R
+AGG-09;USW-Pro-Aggregation;18;SFP+;FO-17;SW-17;9;2 × UACC-OM-SM-10G-D;B;S
+AGG-09;USW-Pro-Aggregation;19;SFP+;FO-18;SW-18;9;2 × UACC-OM-SM-10G-D;B;T
+AGG-09;USW-Pro-Aggregation;20;SFP+;FO-19;SW-19;9;2 × UACC-OM-SM-10G-D;B;U
+AGG-09;USW-Pro-Aggregation;21;SFP+;FO-20;SW-20;9;2 × UACC-OM-SM-10G-D;B;V
+AGG-09;USW-Pro-Aggregation;22;SFP+;FO-21;SW-21;9;2 × UACC-OM-SM-10G-D;B;W
+AGG-09;USW-Pro-Aggregation;23;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;24;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;25;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;26;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;27;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;28;SFP+;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;29;SFP28;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;30;SFP28;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;31;SFP28;Libre;;;;B;
+AGG-09;USW-Pro-Aggregation;32;SFP28;Libre;;;;B;
+GW-09;UDM-Pro;11;SFP+ LAN;DAC-28;AGG-09;1;DAC 1 m;A;B
+GW-09;UDM-Pro;9;RJ45 WAN 1 Gb/s;Amont par défaut;Opérateur à confirmer;;Hors métrés;A;

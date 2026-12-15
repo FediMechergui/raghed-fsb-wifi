@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pilot",
+    "name": "FSB · test WAN",
+    "down": 1000,
+    "up": 1000,
+    "rtt": 12,
+    "note": "Port 1 Gb/s. Débits et RTT simulés, ligne FSB inconnue."
+  },
+  {
+    "id": "rnu_test",
+    "name": "RNU · essai 100",
+    "down": 100,
+    "up": 100,
+    "rtt": 20,
+    "note": "Scénario symétrique et RTT supposés, à valider avec le CCK."
+  },
+  {
+    "id": "ooredoo_fixed",
+    "name": "Ooredoo · fixe",
+    "down": 27.74,
+    "up": 21.66,
+    "rtt": 45.48,
+    "note": "Tunisie · moyenne fixe nPerf 2025, hors FSB."
+  },
+  {
+    "id": "orange_fixed",
+    "name": "Orange · fixe",
+    "down": 27.03,
+    "up": 19.91,
+    "rtt": 42.18,
+    "note": "Tunisie · moyenne fixe nPerf 2025, hors FSB."
+  },
+  {
+    "id": "topnet_fixed",
+    "name": "TOPNET · fixe",
+    "down": 17.36,
+    "up": 7.01,
+    "rtt": 37.78,
+    "note": "Tunisie · moyenne fixe nPerf 2025, hors FSB."
+  },
+  {
+    "id": "globalnet_fixed",
+    "name": "GlobalNet · fixe",
+    "down": 16.14,
+    "up": 7.92,
+    "rtt": 41.4,
+    "note": "Tunisie · moyenne fixe nPerf 2025, hors FSB."
+  },
+  {
+    "id": "tt_4g",
+    "name": "Tunisie Telecom · 4G",
+    "down": 51.64,
+    "up": 15.32,
+    "rtt": 41.96,
+    "note": "Tunisie · moyenne 4G nPerf 2025, hors FSB."
+  },
+  {
+    "id": "orange_4g",
+    "name": "Orange · 4G",
+    "down": 37.17,
+    "up": 15.08,
+    "rtt": 33.52,
+    "note": "Tunisie · moyenne 4G nPerf 2025, hors FSB."
+  },
+  {
+    "id": "ooredoo_4g",
+    "name": "Ooredoo · 4G",
+    "down": 33.96,
+    "up": 12.79,
+    "rtt": 48.81,
+    "note": "Tunisie · moyenne 4G nPerf 2025, hors FSB."
+  },
+  {
+    "id": "jdid_pro",
+    "name": "Ooredoo · Jdid Pro",
+    "down": 4,
+    "up": 1,
+    "rtt": 60,
+    "note": "Fixe Jdid Pro annoncé à Zarzouna. Éligibilité FSB inconnue, RTT supposé."
+  }
+]

@@ -1,0 +1,14 @@
+* -text
+*.md text eol=lf
+*.gd text eol=lf
+*.py text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.png binary
+*.jpg binary
+*.ogg binary
+*.bin binary
+*.glb binary
+*.hdr binary
+*.pdf binary
+*.zip binary

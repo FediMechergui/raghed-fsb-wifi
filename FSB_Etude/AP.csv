@@ -1,0 +1,48 @@
+﻿AP proposé;Modèle;Câble;Commutateur;Port;IP gestion fixe /24;Profil;VLAN étudiant;Niveau;Est UTM 32N (m);Nord UTM 32N (m);Hauteur locale (m);Canal 2,4 GHz simulé;Canal 5 GHz simulé;Largeur par bande (MHz);Puissance 2,4 GHz cible;Puissance 5 GHz cible;Statut
+IN-01-0;U6 Pro;CU-01;SW-01;1;192.168.36.51;RAD-32;32;RDC;578077.56;4124979.05;2;1;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-02-0;U6 Pro;CU-02;SW-02;1;192.168.36.52;RAD-36;36;RDC;577984.91;4124954.47;2;1;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-02-1;U6 Pro;CU-03;SW-02;2;192.168.36.53;RAD-36;36;R+1;577984.91;4124954.47;2;11;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-03-0;U6 Pro;CU-04;SW-03;1;192.168.36.54;RAD-31;31;RDC;578126.64;4124950.12;2;1;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-03-1;U6 Pro;CU-05;SW-03;2;192.168.36.55;RAD-31;31;R+1;578126.64;4124950.12;2;11;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-03-2;U6 Pro;CU-06;SW-03;3;192.168.36.56;RAD-31;31;R+2;578126.64;4124950.12;2;6;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-04-0;U6 Pro;CU-07;SW-04;1;192.168.36.57;RAD-36;36;RDC;578021.79;4124939.22;2;6;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-05-0;U6 Pro;CU-08;SW-05;1;192.168.36.58;RAD-33;33;RDC;578103.45;4124934.5;2;11;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-05-1;U6 Pro;CU-09;SW-05;2;192.168.36.59;RAD-33;33;R+1;578103.45;4124934.5;2;1;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-06-0;U6 Pro;CU-10;SW-06;1;192.168.36.60;RAD-33;33;RDC;578077.9;4124922.66;2;11;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-06-1;U6 Pro;CU-11;SW-06;2;192.168.36.61;RAD-33;33;R+1;578077.9;4124922.66;2;6;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-07-0;U6 Pro;CU-12;SW-07;1;192.168.36.62;RAD-33;33;RDC;578151.82;4124917.21;2;6;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-08-0;U6 Pro;CU-13;SW-08;1;192.168.36.63;RAD-36;36;RDC;577977.68;4124914.09;2;6;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-08-1;U6 Pro;CU-14;SW-08;2;192.168.36.64;RAD-36;36;R+1;577977.68;4124914.09;2;11;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-08-2;U6 Pro;CU-15;SW-08;3;192.168.36.65;RAD-36;36;R+2;577977.68;4124914.09;2;1;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-09-0;U6 Pro;CU-16;SW-09;1;192.168.36.66;RAD-37;37;RDC;578048.92;4124904.22;2;1;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-09-1;U6 Pro;CU-17;SW-09;2;192.168.36.67;RAD-37;37;R+1;578048.92;4124904.22;2;6;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-10-0;U6 Pro;CU-18;SW-10;1;192.168.36.68;RAD-33;33;RDC;578124.3;4124898.29;2;1;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-11-0;U6 Pro;CU-19;SW-11;1;192.168.36.69;RAD-35;35;RDC;577978.15;4124884.45;2;6;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-11-1;U6 Pro;CU-20;SW-11;2;192.168.36.70;RAD-35;35;R+1;577978.15;4124884.45;2;11;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-12-0;U6 Pro;CU-21;SW-12;1;192.168.36.71;RAD-34;34;RDC;578173.16;4124882.58;2;1;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-12-1;U6 Pro;CU-22;SW-12;2;192.168.36.72;RAD-34;34;R+1;578173.16;4124882.58;2;6;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-12-2;U6 Pro;CU-23;SW-12;3;192.168.36.73;RAD-34;34;R+2;578173.16;4124882.58;2;11;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-13-0;U6 Pro;CU-24;SW-13;1;192.168.36.74;RAD-35;35;RDC;578005.12;4124873.18;2;6;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-13-1;U6 Pro;CU-25;SW-13;2;192.168.36.75;RAD-35;35;R+1;578005.12;4124873.18;2;1;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-14-0;U6 Pro;CU-26;SW-14;1;192.168.36.76;RAD-32;32;RDC;578150.86;4124866.76;2;11;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-14-1;U6 Pro;CU-27;SW-14;2;192.168.36.77;RAD-32;32;R+1;578150.86;4124866.76;2;1;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-14-2;U6 Pro;CU-28;SW-14;3;192.168.36.78;RAD-32;32;R+2;578150.86;4124866.76;2;6;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-15-0;U6 Pro;CU-29;SW-15;1;192.168.36.79;RAD-36;36;RDC;578052.73;4124855.72;2;11;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-15-1;U6 Pro;CU-30;SW-15;2;192.168.36.80;RAD-36;36;R+1;578052.73;4124855.72;2;1;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-16-0;U6 Pro;CU-31;SW-16;1;192.168.36.81;RAD-39;39;RDC;578106.49;4124800.82;2;1;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-16-1;U6 Pro;CU-32;SW-16;2;192.168.36.82;RAD-33;33;R+1;578106.49;4124800.82;2;6;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-17-0;U6 Pro;CU-33;SW-17;1;192.168.36.83;RAD-33;33;RDC;578027.81;4124803.35;2;1;48;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-17-1;U6 Pro;CU-34;SW-17;2;192.168.36.84;RAD-33;33;R+1;578027.81;4124803.35;2;6;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-18-0;U6 Pro;CU-35;SW-18;1;192.168.36.85;RAD-31;31;RDC;578143.82;4124787.96;2;1;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-19-0;U6 Pro;CU-36;SW-19;1;192.168.36.86;RAD-33;33;RDC;578042.67;4124784.38;2;11;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-20-0;U6 Pro;CU-37;SW-20;1;192.168.36.87;RAD-33;33;RDC;578156.06;4124768.15;2;11;40;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-20-1;U6 Pro;CU-38;SW-20;2;192.168.36.88;RAD-33;33;R+1;578156.06;4124768.15;2;6;36;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+IN-21-0;U6 Pro;CU-39;SW-21;1;192.168.36.89;RAD-33;33;RDC;578058.43;4124765.72;2;1;44;20;Faible;Moyenne;Simulation, valider le profil Tunisie et mesurer avant émission
+AP01;U6 Mesh;CU-40;SW-01;4;192.168.36.90;RAD-38;38;Extérieur;578029.0;4124993.0;3;11;40;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP02;U6 Mesh;CU-41;SW-09;4;192.168.36.91;RAD-38;38;Extérieur;578025.0;4124914.0;3;11;40;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP03;U6 Mesh;CU-42;SW-08;4;192.168.36.92;RAD-38;38;Extérieur;577947.0;4124903.0;3;1;48;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP04;U6 Mesh;CU-43;SW-10;4;192.168.36.93;RAD-38;38;Extérieur;578099.0;4124902.0;3;6;48;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP05;U6 Mesh;CU-44;SW-07;4;192.168.36.94;RAD-38;38;Extérieur;578174.0;4124920.0;3;11;44;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP06;U6 Mesh;CU-45;SW-15;4;192.168.36.95;RAD-38;38;Extérieur;578068.0;4124842.0;3;6;36;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP07;U6 Mesh;CU-46;SW-12;4;192.168.36.96;RAD-38;38;Extérieur;578205.0;4124830.0;3;11;48;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier
+AP08;U6 Mesh;CU-47;SW-18;4;192.168.36.97;RAD-38;38;Extérieur;578115.0;4124787.0;3;11;48;20;Faible;Moyenne;Étude hors antenne, autorisation extérieure à vérifier

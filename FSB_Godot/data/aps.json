@@ -1,0 +1,58 @@
+[
+  {
+    "id": "AP01",
+    "x": -71,
+    "z": -123,
+    "label": "Place nord",
+    "unifi": "02-AP-01"
+  },
+  {
+    "id": "AP02",
+    "x": -58,
+    "z": -75,
+    "label": "Placette 04",
+    "unifi": "04-AP-01"
+  },
+  {
+    "id": "AP03",
+    "x": -96,
+    "z": -35,
+    "label": "Sciences et bibliothèque",
+    "unifi": "11-AP-01"
+  },
+  {
+    "id": "AP04",
+    "x": -1,
+    "z": -32,
+    "label": "Allée centrale",
+    "unifi": "10-AP-01"
+  },
+  {
+    "id": "AP05",
+    "x": 77,
+    "z": -35,
+    "label": "Allée est",
+    "unifi": "12-AP-01"
+  },
+  {
+    "id": "AP06",
+    "x": -65,
+    "z": 45,
+    "label": "Dégagement sud-ouest",
+    "unifi": "15-AP-01"
+  },
+  {
+    "id": "AP07",
+    "x": -5,
+    "z": 21,
+    "label": "Cour des amphis",
+    "unifi": "16-AP-01"
+  },
+  {
+    "id": "AP08",
+    "x": 15,
+    "z": 83,
+    "label": "Entre les amphis",
+    "unifi": "16-AP-02"
+  }
+]

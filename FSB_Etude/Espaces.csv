@@ -1,0 +1,346 @@
+﻿Zone;Bâtiment;Niveau;Code ou nom;Usage simulé;Longueur enveloppe (m);Largeur enveloppe (m);Périmètre (m);Aire horizontale (m²);Plancher à plancher (m);Est repère UTM 32N (m);Nord repère UTM 32N (m);Statut;Source du nom;Lien EDT
+Z-01-0-01;Bâtiment 01;RDC;Circulation;Circulation;58.39;4.0;124.73;233.46;5.5;578075.508;4124975.891;Géométrie et position simulées;Libellé générique;
+Z-01-0-02;Bâtiment 01;RDC;Buvette;Restauration;14.16;14.1;56.47;117.25;5.5;578054.008;4124968.748;Géométrie et position simulées;Libellé générique;
+Z-01-0-03;Bâtiment 01;RDC;Distribution;Restauration;23.0;14.22;74.38;326.32;5.5;578067.34;4124981.296;Géométrie et position simulées;Libellé générique;
+Z-01-0-04;Bâtiment 01;RDC;Cuisine;Annexe;33.44;21.31;117.44;643.48;5.5;578080.04;4125000.754;Géométrie et position simulées;Libellé générique;
+Z-01-0-05;Bâtiment 01;RDC;Restaurant 1;Restauration;29.02;15.66;89.18;452.45;5.5;578069.051;4124959.494;Géométrie et position simulées;Libellé générique;
+Z-01-0-06;Bâtiment 01;RDC;Restaurant 2;Restauration;29.45;15.58;89.86;456.69;5.5;578093.025;4124976.134;Géométrie et position simulées;Libellé générique;
+Z-02-0-01;Bâtiment 02;RDC;Circulation;Circulation;63.69;11.53;150.43;185.75;3.5;577984.916;4124954.47;Géométrie et position simulées;Libellé générique;
+Z-02-0-02;Bâtiment 02;RDC;Escalier;Escalier;4.53;4.4;17.85;19.91;3.5;577958.521;4124940.5;Géométrie et position simulées;Libellé générique;
+Z-02-0-03;Bâtiment 02;RDC;Salle 01;Salle de cours;26.16;4.53;61.33;117.92;3.5;577971.072;4124949.177;Géométrie et position simulées;Libellé générique;
+Z-02-0-04;Bâtiment 02;RDC;Salle 02;Salle de cours;15.78;4.49;40.51;70.61;3.5;577990.467;4124962.586;Géométrie et position simulées;Libellé générique;
+Z-02-0-05;Bâtiment 02;RDC;Salle 03;Salle de cours;14.76;4.46;38.41;65.71;3.5;578003.024;4124971.268;Géométrie et position simulées;Libellé générique;
+Z-02-0-06;Bâtiment 02;RDC;Salle 04;Salle de cours;14.76;4.47;38.44;65.85;3.5;577966.809;4124937.669;Géométrie et position simulées;Libellé générique;
+Z-02-0-07;Bâtiment 02;RDC;Salle 05;Salle de cours;15.78;4.49;40.52;70.7;3.5;577979.368;4124946.353;Géométrie et position simulées;Libellé générique;
+Z-02-0-08;Bâtiment 02;RDC;Salle 06;Salle de cours;15.78;4.51;40.56;71.06;3.5;577994.484;4124956.806;Géométrie et position simulées;Libellé générique;
+Z-02-0-09;Bâtiment 02;RDC;Salle 07;Salle de cours;14.78;4.53;38.59;66.82;3.5;578007.048;4124965.493;Géométrie et position simulées;Libellé générique;
+Z-02-1-01;Bâtiment 02;R+1;Circulation;Circulation;63.69;11.53;150.43;185.75;3.5;577984.916;4124954.47;Géométrie et position simulées;Libellé générique;
+Z-02-1-02;Bâtiment 02;R+1;Escalier;Escalier;4.53;4.4;17.85;19.91;3.5;577958.521;4124940.5;Géométrie et position simulées;Libellé générique;
+Z-02-1-03;Bâtiment 02;R+1;Salle 01;Salle de cours;26.16;4.53;61.33;117.92;3.5;577971.072;4124949.177;Géométrie et position simulées;Libellé générique;
+Z-02-1-04;Bâtiment 02;R+1;Salle 02;Salle de cours;15.78;4.49;40.51;70.61;3.5;577990.467;4124962.586;Géométrie et position simulées;Libellé générique;
+Z-02-1-05;Bâtiment 02;R+1;Salle 03;Salle de cours;14.76;4.46;38.41;65.71;3.5;578003.024;4124971.268;Géométrie et position simulées;Libellé générique;
+Z-02-1-06;Bâtiment 02;R+1;Salle 04;Salle de cours;14.76;4.47;38.44;65.85;3.5;577966.809;4124937.669;Géométrie et position simulées;Libellé générique;
+Z-02-1-07;Bâtiment 02;R+1;Salle 05;Salle de cours;15.78;4.49;40.52;70.7;3.5;577979.368;4124946.353;Géométrie et position simulées;Libellé générique;
+Z-02-1-08;Bâtiment 02;R+1;Salle 06;Salle de cours;15.78;4.51;40.56;71.06;3.5;577994.484;4124956.806;Géométrie et position simulées;Libellé générique;
+Z-02-1-09;Bâtiment 02;R+1;Salle 07;Salle de cours;14.78;4.53;38.59;66.82;3.5;578007.048;4124965.493;Géométrie et position simulées;Libellé générique;
+Z-03-0-01;Bâtiment 03;RDC;Circulation;Circulation;51.76;12.48;128.47;157.79;3.833;578126.64;4124950.116;Géométrie et position simulées;Libellé générique;
+Z-03-0-02;Bâtiment 03;RDC;Escalier;Escalier;4.98;4.4;18.73;21.85;3.833;578110.057;4124967.452;Géométrie et position simulées;Libellé générique;
+Z-03-0-03;Bâtiment 03;RDC;105;Salle de cours;20.2;4.97;50.33;100.35;3.833;578117.058;4124957.349;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-03-0-04;Bâtiment 03;RDC;107;Salle de cours;12.8;4.96;35.52;63.46;3.833;578127.936;4124941.648;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1buv5FVnsD3ViOtY9Xj0pd00jm0pX9bGY/view?usp=drivesdk
+Z-03-0-05;Bâtiment 03;RDC;108;Salle de cours;11.77;4.96;33.43;58.25;3.833;578134.93;4124931.554;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1buv5FVnsD3ViOtY9Xj0pd00jm0pX9bGY/view?usp=drivesdk
+Z-03-0-06;Bâtiment 03;RDC;109;Salle de cours;11.77;4.97;33.46;58.41;3.833;578118.354;4124968.68;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1DB1kgCK6Fap9uz0OP4nY1I82-cowpjqW/view?usp=drivesdk
+Z-03-0-07;Bâtiment 03;RDC;Salle 05;Salle de cours;12.8;4.97;35.53;63.58;3.833;578125.347;4124958.584;Géométrie et position simulées;Libellé générique;
+Z-03-0-08;Bâtiment 03;RDC;Salle 06;Salle de cours;12.8;4.97;35.54;63.62;3.833;578134.115;4124945.925;Géométrie et position simulées;Libellé générique;
+Z-03-0-09;Bâtiment 03;RDC;Salle 07;Salle de cours;11.8;4.98;33.53;58.64;3.833;578141.116;4124935.818;Géométrie et position simulées;Libellé générique;
+Z-03-1-01;Bâtiment 03;R+1;Circulation;Circulation;51.76;12.48;128.47;157.79;3.833;578126.64;4124950.116;Géométrie et position simulées;Libellé générique;
+Z-03-1-02;Bâtiment 03;R+1;Escalier;Escalier;4.98;4.4;18.73;21.85;3.833;578110.057;4124967.452;Géométrie et position simulées;Libellé générique;
+Z-03-1-03;Bâtiment 03;R+1;201;Salle de cours;20.2;4.97;50.33;100.35;3.833;578117.058;4124957.349;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1M13VvPKeUmhHgNzZrYTBaAMLixyIebn-/view?usp=drivesdk
+Z-03-1-04;Bâtiment 03;R+1;202;Salle de cours;12.8;4.96;35.52;63.46;3.833;578127.936;4124941.648;Géométrie et position simulées;EDT;https://drive.google.com/file/d/13CCCD1O4aC-MqFX2K0wgTtYOXgKdnLq1/view?usp=drivesdk
+Z-03-1-05;Bâtiment 03;R+1;203;Salle de cours;11.77;4.96;33.43;58.25;3.833;578134.93;4124931.554;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1buv5FVnsD3ViOtY9Xj0pd00jm0pX9bGY/view?usp=drivesdk
+Z-03-1-06;Bâtiment 03;R+1;204;Salle de cours;11.77;4.97;33.46;58.41;3.833;578118.354;4124968.68;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Cr0aQBJaNGC0cdcumGmdexn389GWNciW/view?usp=drivesdk
+Z-03-1-07;Bâtiment 03;R+1;205;Salle de cours;12.8;4.97;35.53;63.58;3.833;578125.347;4124958.584;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-03-1-08;Bâtiment 03;R+1;207;Salle de cours;12.8;4.97;35.54;63.62;3.833;578134.115;4124945.925;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Yf-CNr8l5o6_RNUnKa1UybPTtRZ5kLzP/view?usp=drivesdk
+Z-03-1-09;Bâtiment 03;R+1;208;Salle de cours;11.8;4.98;33.53;58.64;3.833;578141.116;4124935.818;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1M13VvPKeUmhHgNzZrYTBaAMLixyIebn-/view?usp=drivesdk
+Z-03-2-01;Bâtiment 03;R+2;Circulation;Circulation;51.76;12.48;128.47;157.79;3.833;578126.64;4124950.116;Géométrie et position simulées;Libellé générique;
+Z-03-2-02;Bâtiment 03;R+2;Escalier;Escalier;4.98;4.4;18.73;21.85;3.833;578110.057;4124967.452;Géométrie et position simulées;Libellé générique;
+Z-03-2-03;Bâtiment 03;R+2;301;Salle de cours;20.2;4.97;50.33;100.35;3.833;578117.058;4124957.349;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-03-2-04;Bâtiment 03;R+2;302;Salle de cours;12.8;4.96;35.52;63.46;3.833;578127.936;4124941.648;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-03-2-05;Bâtiment 03;R+2;303;Salle de cours;11.77;4.96;33.43;58.25;3.833;578134.93;4124931.554;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-03-2-06;Bâtiment 03;R+2;307;Salle de cours;11.77;4.97;33.46;58.41;3.833;578118.354;4124968.68;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1LKMbKhO5PKmnx9-App_W85eEtf-k0JBK/view?usp=drivesdk
+Z-03-2-07;Bâtiment 03;R+2;309;Salle de cours;12.8;4.97;35.53;63.58;3.833;578125.347;4124958.584;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-03-2-08;Bâtiment 03;R+2;Salle 06;Salle de cours;12.8;4.97;35.54;63.62;3.833;578134.115;4124945.925;Géométrie et position simulées;Libellé générique;
+Z-03-2-09;Bâtiment 03;R+2;Salle 07;Salle de cours;11.8;4.98;33.53;58.64;3.833;578141.116;4124935.818;Géométrie et position simulées;Libellé générique;
+Z-04-0-01;Bâtiment 04;RDC;G Amphi;Amphithéâtre;27.74;15.68;75.67;361.36;8.0;578017.514;4124945.291;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-04-0-02;Bâtiment 04;RDC;Circulation;Circulation;25.69;3.5;54.13;76.74;8.0;578022.511;4124938.403;Géométrie et position simulées;Libellé générique;
+Z-04-0-03;Bâtiment 04;RDC;Accueil;Annexe;18.16;3.92;39.38;54.4;8.0;578024.607;4124935.473;Géométrie et position simulées;Libellé générique;
+Z-05-0-01;Bâtiment 05;RDC;Circulation;Circulation;51.77;12.48;128.49;157.82;4.5;578103.452;4124934.498;Géométrie et position simulées;Libellé générique;
+Z-05-0-02;Bâtiment 05;RDC;Escalier;Escalier;4.98;4.4;18.74;21.86;4.5;578086.866;4124951.837;Géométrie et position simulées;Libellé générique;
+Z-05-0-03;Bâtiment 05;RDC;Salle 01;Salle de cours;20.2;4.98;50.34;100.42;4.5;578093.867;4124941.733;Géométrie et position simulées;Libellé générique;
+Z-05-0-04;Bâtiment 05;RDC;Salle 02;Salle de cours;12.8;4.96;35.52;63.51;4.5;578104.746;4124926.031;Géométrie et position simulées;Libellé générique;
+Z-05-0-05;Bâtiment 05;RDC;Salle 03;Salle de cours;11.78;4.96;33.45;58.33;4.5;578111.743;4124915.933;Géométrie et position simulées;Libellé générique;
+Z-05-0-06;Bâtiment 05;RDC;Salle 04;Salle de cours;11.77;4.96;33.46;58.38;4.5;578095.163;4124953.065;Géométrie et position simulées;Libellé générique;
+Z-05-0-07;Bâtiment 05;RDC;Salle 05;Salle de cours;12.8;4.97;35.53;63.57;4.5;578102.158;4124942.968;Géométrie et position simulées;Libellé générique;
+Z-05-0-08;Bâtiment 05;RDC;Salle 06;Salle de cours;12.8;4.97;35.54;63.64;4.5;578110.927;4124930.308;Géométrie et position simulées;Libellé générique;
+Z-05-0-09;Bâtiment 05;RDC;Salle 07;Salle de cours;11.8;4.98;33.54;58.69;4.5;578117.929;4124920.2;Géométrie et position simulées;Libellé générique;
+Z-05-1-01;Bâtiment 05;R+1;Circulation;Circulation;51.77;12.48;128.49;157.82;4.5;578103.452;4124934.498;Géométrie et position simulées;Libellé générique;
+Z-05-1-02;Bâtiment 05;R+1;Escalier;Escalier;4.98;4.4;18.74;21.86;4.5;578086.866;4124951.837;Géométrie et position simulées;Libellé générique;
+Z-05-1-03;Bâtiment 05;R+1;Salle 01;Salle de cours;20.2;4.98;50.34;100.42;4.5;578093.867;4124941.733;Géométrie et position simulées;Libellé générique;
+Z-05-1-04;Bâtiment 05;R+1;Salle 02;Salle de cours;12.8;4.96;35.52;63.51;4.5;578104.746;4124926.031;Géométrie et position simulées;Libellé générique;
+Z-05-1-05;Bâtiment 05;R+1;Salle 03;Salle de cours;11.78;4.96;33.45;58.33;4.5;578111.743;4124915.933;Géométrie et position simulées;Libellé générique;
+Z-05-1-06;Bâtiment 05;R+1;Salle 04;Salle de cours;11.77;4.96;33.46;58.38;4.5;578095.163;4124953.065;Géométrie et position simulées;Libellé générique;
+Z-05-1-07;Bâtiment 05;R+1;Salle 05;Salle de cours;12.8;4.97;35.53;63.57;4.5;578102.158;4124942.968;Géométrie et position simulées;Libellé générique;
+Z-05-1-08;Bâtiment 05;R+1;Salle 06;Salle de cours;12.8;4.97;35.54;63.64;4.5;578110.927;4124930.308;Géométrie et position simulées;Libellé générique;
+Z-05-1-09;Bâtiment 05;R+1;Salle 07;Salle de cours;11.8;4.98;33.54;58.69;4.5;578117.929;4124920.2;Géométrie et position simulées;Libellé générique;
+Z-06-0-01;Bâtiment 06;RDC;Circulation;Circulation;18.42;2.55;41.91;46.94;3.75;578077.901;4124922.658;Géométrie et position simulées;Libellé générique;
+Z-06-0-02;Bâtiment 06;RDC;Escalier;Escalier;4.83;3.35;16.33;16.12;3.75;578070.566;4124926.766;Géométrie et position simulées;Libellé générique;
+Z-06-0-03;Bâtiment 06;RDC;Conf 3;Amphithéâtre;15.08;4.84;39.82;72.89;3.75;578075.809;4124919.195;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1DB1kgCK6Fap9uz0OP4nY1I82-cowpjqW/view?usp=drivesdk
+Z-06-0-04;Bâtiment 06;RDC;EAD1;Laboratoire;9.19;4.84;28.04;44.42;3.75;578078.321;4124928.539;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Yf-CNr8l5o6_RNUnKa1UybPTtRZ5kLzP/view?usp=drivesdk
+Z-06-0-05;Bâtiment 06;RDC;EAD2;Laboratoire;9.23;4.83;28.1;44.54;3.75;578083.558;4124920.973;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Yf-CNr8l5o6_RNUnKa1UybPTtRZ5kLzP/view?usp=drivesdk
+Z-06-1-01;Bâtiment 06;R+1;Circulation;Circulation;18.42;2.55;41.91;46.94;3.75;578077.901;4124922.658;Géométrie et position simulées;Libellé générique;
+Z-06-1-02;Bâtiment 06;R+1;Escalier;Escalier;4.83;3.35;16.33;16.12;3.75;578070.566;4124926.766;Géométrie et position simulées;Libellé générique;
+Z-06-1-03;Bâtiment 06;R+1;Salle 01;Salle de cours;15.08;4.84;39.82;72.89;3.75;578075.809;4124919.195;Géométrie et position simulées;Libellé générique;
+Z-06-1-04;Bâtiment 06;R+1;Salle 02;Salle de cours;9.19;4.84;28.04;44.42;3.75;578078.321;4124928.539;Géométrie et position simulées;Libellé générique;
+Z-06-1-05;Bâtiment 06;R+1;Salle 03;Salle de cours;9.23;4.83;28.1;44.54;3.75;578083.558;4124920.973;Géométrie et position simulées;Libellé générique;
+Z-07-0-01;Bâtiment 07;RDC;Circulation;Circulation;19.59;2.55;44.24;49.91;4.5;578151.814;4124917.209;Géométrie et position simulées;Libellé générique;
+Z-07-0-02;Bâtiment 07;RDC;Salle 01;Salle de cours;9.77;6.51;32.39;62.85;4.5;578145.334;4124918.669;Géométrie et position simulées;Libellé générique;
+Z-07-0-03;Bâtiment 07;RDC;Salle 02;Salle de cours;9.85;6.39;32.3;62.15;4.5;578150.95;4124910.656;Géométrie et position simulées;Libellé générique;
+Z-07-0-04;Bâtiment 07;RDC;Salle 03;Salle de cours;9.85;6.39;32.32;62.24;4.5;578152.682;4124923.766;Géométrie et position simulées;Libellé générique;
+Z-07-0-05;Bâtiment 07;RDC;Salle 04;Salle de cours;9.78;6.51;32.4;62.9;4.5;578158.295;4124915.751;Géométrie et position simulées;Libellé générique;
+Z-08-0-01;Bâtiment 08;RDC;Circulation;Circulation;46.43;16.39;127.77;157.09;3.667;577976.833;4124913.816;Géométrie et position simulées;Libellé générique;
+Z-08-0-02;Bâtiment 08;RDC;Escalier;Escalier;6.6;4.38;21.97;23.64;3.667;577956.808;4124904.982;Géométrie et position simulées;Libellé générique;
+Z-08-0-03;Bâtiment 08;RDC;Géo 101;Laboratoire;18.11;6.6;49.23;117.84;3.667;577965.646;4124911.737;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-08-0-04;Bâtiment 08;RDC;Géo 103;Laboratoire;11.75;6.39;36.18;74.47;3.667;577980.126;4124921.659;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1L0BrOT8dW5Ha7wlpG8OgywXE-JzHQAmP/view?usp=drivesdk
+Z-08-0-05;Bâtiment 08;RDC;Géo 107;Laboratoire;10.75;6.28;33.92;66.83;3.667;577989.403;4124928.018;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1F7Osp9An8fxMduSSbUZT1egLJoZ6D2cB/view?usp=drivesdk
+Z-08-0-06;Bâtiment 08;RDC;Géo 108;Laboratoire;22.51;7.36;59.55;139.33;3.667;577970.605;4124903.74;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-08-0-07;Bâtiment 08;RDC;Géo Labo;Laboratoire;11.75;7.5;38.39;87.48;3.667;577985.528;4124913.918;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1TEE7hJgQg18JBVTk9DtZ2Rfho2bmp2yN/view?usp=drivesdk
+Z-08-0-08;Bâtiment 08;RDC;Salle 06;Salle de cours;10.7;7.61;36.46;80.66;3.667;577994.776;4124920.257;Géométrie et position simulées;Libellé générique;
+Z-08-1-01;Bâtiment 08;R+1;Circulation;Circulation;46.43;16.39;127.77;157.09;3.667;577976.833;4124913.816;Géométrie et position simulées;Libellé générique;
+Z-08-1-02;Bâtiment 08;R+1;Escalier;Escalier;6.6;4.38;21.97;23.64;3.667;577956.808;4124904.982;Géométrie et position simulées;Libellé générique;
+Z-08-1-03;Bâtiment 08;R+1;Géo 204;Laboratoire;18.11;6.6;49.23;117.84;3.667;577965.646;4124911.737;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-08-1-04;Bâtiment 08;R+1;Salle 02;Salle de cours;11.75;6.39;36.18;74.47;3.667;577980.126;4124921.659;Géométrie et position simulées;Libellé générique;
+Z-08-1-05;Bâtiment 08;R+1;Salle 03;Salle de cours;10.75;6.28;33.92;66.83;3.667;577989.403;4124928.018;Géométrie et position simulées;Libellé générique;
+Z-08-1-06;Bâtiment 08;R+1;Salle 04;Salle de cours;22.51;7.36;59.55;139.33;3.667;577970.605;4124903.74;Géométrie et position simulées;Libellé générique;
+Z-08-1-07;Bâtiment 08;R+1;Salle 05;Salle de cours;11.75;7.5;38.39;87.48;3.667;577985.528;4124913.918;Géométrie et position simulées;Libellé générique;
+Z-08-1-08;Bâtiment 08;R+1;Salle 06;Salle de cours;10.7;7.61;36.46;80.66;3.667;577994.776;4124920.257;Géométrie et position simulées;Libellé générique;
+Z-08-2-01;Bâtiment 08;R+2;Circulation;Circulation;46.43;16.39;127.77;157.09;3.667;577976.833;4124913.816;Géométrie et position simulées;Libellé générique;
+Z-08-2-02;Bâtiment 08;R+2;Escalier;Escalier;6.6;4.38;21.97;23.64;3.667;577956.808;4124904.982;Géométrie et position simulées;Libellé générique;
+Z-08-2-03;Bâtiment 08;R+2;Géo 304;Laboratoire;18.11;6.6;49.23;117.84;3.667;577965.646;4124911.737;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-08-2-04;Bâtiment 08;R+2;Géo 306;Laboratoire;11.75;6.39;36.18;74.47;3.667;577980.126;4124921.659;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1TEE7hJgQg18JBVTk9DtZ2Rfho2bmp2yN/view?usp=drivesdk
+Z-08-2-05;Bâtiment 08;R+2;Géo 308;Laboratoire;10.75;6.28;33.92;66.83;3.667;577989.403;4124928.018;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1TEE7hJgQg18JBVTk9DtZ2Rfho2bmp2yN/view?usp=drivesdk
+Z-08-2-06;Bâtiment 08;R+2;Salle 04;Salle de cours;22.51;7.36;59.55;139.33;3.667;577970.605;4124903.74;Géométrie et position simulées;Libellé générique;
+Z-08-2-07;Bâtiment 08;R+2;Salle 05;Salle de cours;11.75;7.5;38.39;87.48;3.667;577985.528;4124913.918;Géométrie et position simulées;Libellé générique;
+Z-08-2-08;Bâtiment 08;R+2;Salle 06;Salle de cours;10.7;7.61;36.46;80.66;3.667;577994.776;4124920.257;Géométrie et position simulées;Libellé générique;
+Z-09-0-01;Bâtiment 09;RDC;Circulation;Circulation;32.5;23.72;128.25;184.15;4.25;578048.919;4124904.217;Géométrie et position simulées;Libellé générique;
+Z-09-0-02;Bâtiment 09;RDC;Escalier;Escalier;11.97;4.35;32.58;51.85;4.25;578033.33;4124913.347;Géométrie et position simulées;Libellé générique;
+Z-09-0-03;Bâtiment 09;RDC;Lecture;Bibliothèque;12.91;11.94;49.61;153.58;4.25;578038.253;4124906.275;Géométrie et position simulées;Libellé générique;
+Z-09-0-04;Bâtiment 09;RDC;Périodiques;Bibliothèque;17.31;11.83;58.14;203.62;4.25;578048.374;4124891.76;Géométrie et position simulées;Libellé générique;
+Z-09-0-05;Bâtiment 09;RDC;Collections;Bibliothèque;17.31;11.83;58.14;203.63;4.25;578049.463;4124916.675;Géométrie et position simulées;Libellé générique;
+Z-09-0-06;Bâtiment 09;RDC;Prêt;Annexe;17.27;11.97;58.32;205.44;4.25;578060.828;4124900.375;Géométrie et position simulées;Libellé générique;
+Z-09-1-01;Bâtiment 09;R+1;Circulation;Circulation;32.5;23.72;128.25;184.15;4.25;578048.919;4124904.217;Géométrie et position simulées;Libellé générique;
+Z-09-1-02;Bâtiment 09;R+1;Escalier;Escalier;11.97;4.35;32.58;51.85;4.25;578033.33;4124913.347;Géométrie et position simulées;Libellé générique;
+Z-09-1-03;Bâtiment 09;R+1;Étude;Bibliothèque;12.91;11.94;49.61;153.58;4.25;578038.253;4124906.275;Géométrie et position simulées;Libellé générique;
+Z-09-1-04;Bâtiment 09;R+1;Archives;Bibliothèque;17.31;11.83;58.14;203.62;4.25;578048.374;4124891.76;Géométrie et position simulées;Libellé générique;
+Z-09-1-05;Bâtiment 09;R+1;Documentation;Bibliothèque;17.31;11.83;58.14;203.63;4.25;578049.463;4124916.675;Géométrie et position simulées;Libellé générique;
+Z-09-1-06;Bâtiment 09;R+1;Consultation;Bibliothèque;17.27;11.97;58.32;205.44;4.25;578060.828;4124900.375;Géométrie et position simulées;Libellé générique;
+Z-10-0-01;Bâtiment 10;RDC;Circulation;Circulation;20.41;2.55;45.83;51.93;4.0;578124.301;4124898.288;Géométrie et position simulées;Libellé générique;
+Z-10-0-02;Bâtiment 10;RDC;Salle 01;Salle de cours;10.37;9.1;38.63;92.85;4.0;578116.781;4124900.137;Géométrie et position simulées;Libellé générique;
+Z-10-0-03;Bâtiment 10;RDC;Salle 02;Salle de cours;10.16;9.24;38.5;92.43;4.0;578125.124;4124905.971;Géométrie et position simulées;Libellé générique;
+Z-10-0-04;Bâtiment 10;RDC;Salle 03;Salle de cours;10.16;9.24;38.49;92.36;4.0;578123.476;4124890.606;Géométrie et position simulées;Libellé générique;
+Z-10-0-05;Bâtiment 10;RDC;Salle 04;Salle de cours;10.37;9.1;38.62;92.82;4.0;578131.817;4124896.44;Géométrie et position simulées;Libellé générique;
+Z-11-0-01;Bâtiment 11;RDC;Circulation;Circulation;33.35;8.35;83.39;90.88;4.5;577979.977;4124886.417;Géométrie et position simulées;Libellé générique;
+Z-11-0-02;Bâtiment 11;RDC;Escalier;Escalier;4.01;3.12;14.23;12.46;4.5;577966.386;4124880.243;Géométrie et position simulées;Libellé générique;
+Z-11-0-03;Bâtiment 11;RDC;SR Mathématiques;Annexe;11.39;3.15;29.05;35.71;4.5;577972.713;4124884.633;Géométrie et position simulées;EDT;https://drive.google.com/file/d/13Fn6GfcOtJo0-asmO950_LqjaR3rvYtc/view?usp=drivesdk
+Z-11-0-04;Bâtiment 11;RDC;Salle 02;Salle de cours;15.36;3.19;37.04;48.65;4.5;577985.838;4124893.742;Géométrie et position simulées;Libellé générique;
+Z-11-0-05;Bâtiment 11;RDC;Salle 03;Salle de cours;15.36;11.66;53.99;121.44;4.5;577974.488;4124874.986;Géométrie et position simulées;Libellé générique;
+Z-11-0-06;Bâtiment 11;RDC;Salle 04;Salle de cours;15.4;2.95;36.65;45.16;4.5;577988.85;4124889.378;Géométrie et position simulées;Libellé générique;
+Z-11-1-01;Bâtiment 11;R+1;Circulation;Circulation;33.35;8.35;83.39;90.88;4.5;577979.977;4124886.417;Géométrie et position simulées;Libellé générique;
+Z-11-1-02;Bâtiment 11;R+1;Escalier;Escalier;4.01;3.12;14.23;12.46;4.5;577966.386;4124880.243;Géométrie et position simulées;Libellé générique;
+Z-11-1-03;Bâtiment 11;R+1;Salle 01;Salle de cours;11.39;3.15;29.05;35.71;4.5;577972.713;4124884.633;Géométrie et position simulées;Libellé générique;
+Z-11-1-04;Bâtiment 11;R+1;Salle 02;Salle de cours;15.36;3.19;37.04;48.65;4.5;577985.838;4124893.742;Géométrie et position simulées;Libellé générique;
+Z-11-1-05;Bâtiment 11;R+1;Salle 03;Salle de cours;15.36;11.66;53.99;121.44;4.5;577974.488;4124874.986;Géométrie et position simulées;Libellé générique;
+Z-11-1-06;Bâtiment 11;R+1;Salle 04;Salle de cours;15.4;2.95;36.65;45.16;4.5;577988.85;4124889.378;Géométrie et position simulées;Libellé générique;
+Z-12-0-01;Bâtiment 12;RDC;Circulation;Circulation;51.77;12.48;128.48;157.81;3.5;578173.164;4124882.572;Géométrie et position simulées;Libellé générique;
+Z-12-0-02;Bâtiment 12;RDC;Escalier;Escalier;4.98;4.4;18.73;21.84;3.5;578156.576;4124899.914;Géométrie et position simulées;Libellé générique;
+Z-12-0-03;Bâtiment 12;RDC;Bio 01;Laboratoire;20.2;4.97;50.35;100.39;3.5;578163.579;4124889.811;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1K51-DS0kenEfJO6wExh_WNOF0tnmKCE2/view?usp=drivesdk
+Z-12-0-04;Bâtiment 12;RDC;Bio 02;Laboratoire;12.8;4.96;35.52;63.48;3.5;578174.459;4124874.106;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1URU7wULL8W_kUCAl1yy-4hqPH6YSr-au/view?usp=drivesdk
+Z-12-0-05;Bâtiment 12;RDC;Bio 03;Laboratoire;11.77;4.96;33.43;58.26;3.5;578181.455;4124864.009;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1buv5FVnsD3ViOtY9Xj0pd00jm0pX9bGY/view?usp=drivesdk
+Z-12-0-06;Bâtiment 12;RDC;Bio 04;Laboratoire;11.77;4.97;33.44;58.37;3.5;578164.876;4124901.139;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1_BrENcrAOGPSh0drrLuiS-ixHeV9kG7_/view?usp=drivesdk
+Z-12-0-07;Bâtiment 12;RDC;Bio 05;Laboratoire;12.8;4.97;35.54;63.6;3.5;578171.869;4124891.044;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-12-0-08;Bâtiment 12;RDC;Bio 06;Laboratoire;12.8;4.97;35.55;63.65;3.5;578180.639;4124878.382;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1YbuyuSStuPsO8bXOEPnw0ePlzQMVc__o/view?usp=drivesdk
+Z-12-0-09;Bâtiment 12;RDC;SR Bio;Annexe;11.8;4.98;33.54;58.67;3.5;578187.642;4124868.273;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-12-1-01;Bâtiment 12;R+1;Circulation;Circulation;51.77;12.48;128.48;157.81;3.5;578173.164;4124882.572;Géométrie et position simulées;Libellé générique;
+Z-12-1-02;Bâtiment 12;R+1;Escalier;Escalier;4.98;4.4;18.73;21.84;3.5;578156.576;4124899.914;Géométrie et position simulées;Libellé générique;
+Z-12-1-03;Bâtiment 12;R+1;Bio 11;Laboratoire;20.2;4.97;50.35;100.39;3.5;578163.579;4124889.811;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-12-1-04;Bâtiment 12;R+1;Bio 12;Laboratoire;12.8;4.96;35.52;63.48;3.5;578174.459;4124874.106;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-12-1-05;Bâtiment 12;R+1;Bio 13;Laboratoire;11.77;4.96;33.43;58.26;3.5;578181.455;4124864.009;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1bjMqvOdiQpDtMDdiy3UnWv4JrzEFiZLI/view?usp=drivesdk
+Z-12-1-06;Bâtiment 12;R+1;Bio 14;Laboratoire;11.77;4.97;33.44;58.37;3.5;578164.876;4124901.139;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-12-1-07;Bâtiment 12;R+1;Bio 15;Laboratoire;12.8;4.97;35.54;63.6;3.5;578171.869;4124891.044;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-12-1-08;Bâtiment 12;R+1;Bio 16;Laboratoire;12.8;4.97;35.55;63.65;3.5;578180.639;4124878.382;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1_BrENcrAOGPSh0drrLuiS-ixHeV9kG7_/view?usp=drivesdk
+Z-12-1-09;Bâtiment 12;R+1;Salle 07;Salle de cours;11.8;4.98;33.54;58.67;3.5;578187.642;4124868.273;Géométrie et position simulées;Libellé générique;
+Z-12-2-01;Bâtiment 12;R+2;Circulation;Circulation;51.77;12.48;128.48;157.81;3.5;578173.164;4124882.572;Géométrie et position simulées;Libellé générique;
+Z-12-2-02;Bâtiment 12;R+2;Escalier;Escalier;4.98;4.4;18.73;21.84;3.5;578156.576;4124899.914;Géométrie et position simulées;Libellé générique;
+Z-12-2-03;Bâtiment 12;R+2;Bio 21;Laboratoire;20.2;4.97;50.35;100.39;3.5;578163.579;4124889.811;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1_BrENcrAOGPSh0drrLuiS-ixHeV9kG7_/view?usp=drivesdk
+Z-12-2-04;Bâtiment 12;R+2;Bio 22;Laboratoire;12.8;4.96;35.52;63.48;3.5;578174.459;4124874.106;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1yOzgEfYKjglW0UKS4O2zNcgm18sR38zF/view?usp=drivesdk
+Z-12-2-05;Bâtiment 12;R+2;Bio 23;Laboratoire;11.77;4.96;33.43;58.26;3.5;578181.455;4124864.009;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1O7soSpUf9wc9xirEun99YJWScgmonlWI/view?usp=drivesdk
+Z-12-2-06;Bâtiment 12;R+2;Bio 31;Laboratoire;11.77;4.97;33.44;58.37;3.5;578164.876;4124901.139;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-12-2-07;Bâtiment 12;R+2;Bio 32;Laboratoire;12.8;4.97;35.54;63.6;3.5;578171.869;4124891.044;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1YbuyuSStuPsO8bXOEPnw0ePlzQMVc__o/view?usp=drivesdk
+Z-12-2-08;Bâtiment 12;R+2;Bio 33;Laboratoire;12.8;4.97;35.55;63.65;3.5;578180.639;4124878.382;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-12-2-09;Bâtiment 12;R+2;Bio 34;Laboratoire;11.8;4.98;33.54;58.67;3.5;578187.642;4124868.273;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1O7soSpUf9wc9xirEun99YJWScgmonlWI/view?usp=drivesdk
+Z-13-0-01;Bâtiment 13;RDC;Circulation;Circulation;44.95;16.43;125.52;154.23;4.5;578005.121;4124873.176;Géométrie et position simulées;Libellé générique;
+Z-13-0-02;Bâtiment 13;RDC;Escalier;Escalier;7.03;4.4;22.84;30.87;4.5;577985.156;4124865.171;Géométrie et position simulées;Libellé générique;
+Z-13-0-03;Bâtiment 13;RDC;PH01;Laboratoire;7.01;5.82;25.65;40.78;4.5;577989.362;4124868.071;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1l_DnkYmg00sOYsRlT7DzRxkGkcKPp1MV/view?usp=drivesdk
+Z-13-0-04;Bâtiment 13;RDC;PH03;Laboratoire;6.99;5.82;25.61;40.64;4.5;577994.157;4124871.378;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1LMCrCPIUr9G0UOAvFz4xuQ9dU0G19nlw/view?usp=drivesdk
+Z-13-0-05;Bâtiment 13;RDC;PH04;Laboratoire;6.97;5.82;25.56;40.51;4.5;577998.952;4124874.684;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-13-0-06;Bâtiment 13;RDC;PH05;Laboratoire;7.62;6.93;29.09;52.76;4.5;578006.627;4124879.976;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Y313bya4HGlJlR_0e75e1pfS6bebMdvg/view?usp=drivesdk
+Z-13-0-07;Bâtiment 13;RDC;PH08;Laboratoire;7.62;6.91;29.03;52.53;4.5;578012.903;4124884.304;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1mwz1Af3GIjKSx8M6ZQlFpy92b1wSwm60/view?usp=drivesdk
+Z-13-0-08;Bâtiment 13;RDC;PH09;Laboratoire;6.88;6.62;26.97;45.43;4.5;578018.767;4124888.347;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1C57lfjwn8pfEcQa2_KrH-pVG3fGsh0bI/view?usp=drivesdk
+Z-13-0-09;Bâtiment 13;RDC;PH10;Laboratoire;6.86;6.62;26.93;45.33;4.5;577991.47;4124858.009;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1bXWGNY1ysTN9hA-v6RczgEL_DGjTSeOQ/view?usp=drivesdk
+Z-13-0-10;Bâtiment 13;RDC;PH11;Laboratoire;7.62;6.89;29.0;52.41;4.5;577997.336;4124862.052;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-13-0-11;Bâtiment 13;RDC;PH12;Laboratoire;7.62;6.92;29.06;52.67;4.5;578003.613;4124866.378;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1go8hIzJpMxHI-JHDslHjmO9xaWTbImIp/view?usp=drivesdk
+Z-13-0-12;Bâtiment 13;RDC;PH13;Laboratoire;6.96;5.72;25.33;39.73;4.5;578011.246;4124871.639;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1NjBdwBQxAd7xbM0UEA9lMCDPKirhEv0j/view?usp=drivesdk
+Z-13-0-13;Bâtiment 13;RDC;PH14;Laboratoire;6.98;5.72;25.38;39.87;4.5;578015.954;4124874.884;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1l_DnkYmg00sOYsRlT7DzRxkGkcKPp1MV/view?usp=drivesdk
+Z-13-0-14;Bâtiment 13;RDC;PH15;Laboratoire;7.01;5.72;25.43;40.01;4.5;578020.662;4124878.129;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1qRO_KNL3O5HqDMpJxz9qUSR5-mHTxs8A/view?usp=drivesdk
+Z-13-0-15;Bâtiment 13;RDC;SR PHYS;Annexe;7.03;4.72;23.47;33.11;4.5;578024.957;4124881.089;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1XRpkLfRsCY4ow-3TwwghkL2j1ooztIds/view?usp=drivesdk
+Z-13-1-01;Bâtiment 13;R+1;Circulation;Circulation;44.95;16.43;125.52;154.23;4.5;578005.121;4124873.176;Géométrie et position simulées;Libellé générique;
+Z-13-1-02;Bâtiment 13;R+1;Escalier;Escalier;7.03;4.4;22.84;30.87;4.5;577985.156;4124865.171;Géométrie et position simulées;Libellé générique;
+Z-13-1-03;Bâtiment 13;R+1;PH16;Laboratoire;7.01;5.82;25.65;40.78;4.5;577989.362;4124868.071;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1QtMDG0gXtGPZZEfr5aMtTfZmMBiY8luT/view?usp=drivesdk
+Z-13-1-04;Bâtiment 13;R+1;PH17;Laboratoire;6.99;5.82;25.61;40.64;4.5;577994.157;4124871.378;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1bXWGNY1ysTN9hA-v6RczgEL_DGjTSeOQ/view?usp=drivesdk
+Z-13-1-05;Bâtiment 13;R+1;PH18;Laboratoire;6.97;5.82;25.56;40.51;4.5;577998.952;4124874.684;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-13-1-06;Bâtiment 13;R+1;PH19;Laboratoire;7.62;6.93;29.09;52.76;4.5;578006.627;4124879.976;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1BhFa-48AdniRibrvW2Z7qyEOUfV3_2RV/view?usp=drivesdk
+Z-13-1-07;Bâtiment 13;R+1;PH20;Laboratoire;7.62;6.91;29.03;52.53;4.5;578012.903;4124884.304;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-13-1-08;Bâtiment 13;R+1;PH21;Laboratoire;6.88;6.62;26.97;45.43;4.5;578018.767;4124888.347;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Y313bya4HGlJlR_0e75e1pfS6bebMdvg/view?usp=drivesdk
+Z-13-1-09;Bâtiment 13;R+1;PH22;Laboratoire;6.86;6.62;26.93;45.33;4.5;577991.47;4124858.009;Géométrie et position simulées;EDT;https://drive.google.com/file/d/10s9pvW9iSndwbViKAFKvoN2G21tg_YxT/view?usp=drivesdk
+Z-13-1-10;Bâtiment 13;R+1;PH23;Laboratoire;7.62;6.89;29.0;52.41;4.5;577997.336;4124862.052;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1orIMGnI-qMos8_9pZRDe0imWxtTiP6bT/view?usp=drivesdk
+Z-13-1-11;Bâtiment 13;R+1;PH24;Laboratoire;7.62;6.92;29.06;52.67;4.5;578003.613;4124866.378;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1f6G3enl9gg-7EWb-iKHfWHA6UmyyCM6q/view?usp=drivesdk
+Z-13-1-12;Bâtiment 13;R+1;PH25;Laboratoire;6.96;5.72;25.33;39.73;4.5;578011.246;4124871.639;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1UVQWtoknbY9ZiknudTPcor5PFJca1G2U/view?usp=drivesdk
+Z-13-1-13;Bâtiment 13;R+1;PH26;Laboratoire;6.98;5.72;25.38;39.87;4.5;578015.954;4124874.884;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1DB1kgCK6Fap9uz0OP4nY1I82-cowpjqW/view?usp=drivesdk
+Z-13-1-14;Bâtiment 13;R+1;PH Num;Laboratoire;7.01;5.72;25.43;40.01;4.5;578020.662;4124878.129;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1wN_SfKYQo2Gstw9O9kE2oLV2zRpki41s/view?usp=drivesdk
+Z-13-1-15;Bâtiment 13;R+1;Salle 13;Salle de cours;7.03;4.72;23.47;33.11;4.5;578024.957;4124881.089;Géométrie et position simulées;Libellé générique;
+Z-14-0-01;Bâtiment 14;RDC;Circulation;Circulation;51.77;12.49;128.5;157.83;3.333;578150.857;4124866.761;Géométrie et position simulées;Libellé générique;
+Z-14-0-02;Bâtiment 14;RDC;Escalier;Escalier;4.98;4.4;18.74;21.86;3.333;578134.272;4124884.099;Géométrie et position simulées;Libellé générique;
+Z-14-0-03;Bâtiment 14;RDC;TP Chimie 07;Laboratoire;20.2;4.98;50.35;100.47;3.333;578141.273;4124873.994;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1d2aZ3JdJNJi52AdxmWGR-AdqlTtOHTsV/view?usp=drivesdk
+Z-14-0-04;Bâtiment 14;RDC;SR CH;Annexe;12.8;4.97;35.53;63.57;3.333;578152.151;4124858.291;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1YbuyuSStuPsO8bXOEPnw0ePlzQMVc__o/view?usp=drivesdk
+Z-14-0-05;Bâtiment 14;RDC;Salle 03;Salle de cours;11.77;4.96;33.46;58.39;3.333;578159.146;4124848.194;Géométrie et position simulées;Libellé générique;
+Z-14-0-06;Bâtiment 14;RDC;Salle 04;Salle de cours;11.78;4.96;33.46;58.38;3.333;578142.569;4124885.327;Géométrie et position simulées;Libellé générique;
+Z-14-0-07;Bâtiment 14;RDC;Salle 05;Salle de cours;12.8;4.97;35.53;63.57;3.333;578149.564;4124875.23;Géométrie et position simulées;Libellé générique;
+Z-14-0-08;Bâtiment 14;RDC;Salle 06;Salle de cours;12.8;4.97;35.54;63.64;3.333;578158.334;4124862.57;Géométrie et position simulées;Libellé générique;
+Z-14-0-09;Bâtiment 14;RDC;Salle 07;Salle de cours;11.8;4.98;33.54;58.69;3.333;578165.336;4124852.463;Géométrie et position simulées;Libellé générique;
+Z-14-1-01;Bâtiment 14;R+1;Circulation;Circulation;51.77;12.49;128.5;157.83;3.333;578150.857;4124866.761;Géométrie et position simulées;Libellé générique;
+Z-14-1-02;Bâtiment 14;R+1;Escalier;Escalier;4.98;4.4;18.74;21.86;3.333;578134.272;4124884.099;Géométrie et position simulées;Libellé générique;
+Z-14-1-03;Bâtiment 14;R+1;CH104;Salle de cours;20.2;4.98;50.35;100.47;3.333;578141.273;4124873.994;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1BhFa-48AdniRibrvW2Z7qyEOUfV3_2RV/view?usp=drivesdk
+Z-14-1-04;Bâtiment 14;R+1;Salle 02;Salle de cours;12.8;4.97;35.53;63.57;3.333;578152.151;4124858.291;Géométrie et position simulées;Libellé générique;
+Z-14-1-05;Bâtiment 14;R+1;Salle 03;Salle de cours;11.77;4.96;33.46;58.39;3.333;578159.146;4124848.194;Géométrie et position simulées;Libellé générique;
+Z-14-1-06;Bâtiment 14;R+1;Salle 04;Salle de cours;11.78;4.96;33.46;58.38;3.333;578142.569;4124885.327;Géométrie et position simulées;Libellé générique;
+Z-14-1-07;Bâtiment 14;R+1;Salle 05;Salle de cours;12.8;4.97;35.53;63.57;3.333;578149.564;4124875.23;Géométrie et position simulées;Libellé générique;
+Z-14-1-08;Bâtiment 14;R+1;Salle 06;Salle de cours;12.8;4.97;35.54;63.64;3.333;578158.334;4124862.57;Géométrie et position simulées;Libellé générique;
+Z-14-1-09;Bâtiment 14;R+1;Salle 07;Salle de cours;11.8;4.98;33.54;58.69;3.333;578165.336;4124852.463;Géométrie et position simulées;Libellé générique;
+Z-14-2-01;Bâtiment 14;R+2;Circulation;Circulation;51.77;12.49;128.5;157.83;3.333;578150.857;4124866.761;Géométrie et position simulées;Libellé générique;
+Z-14-2-02;Bâtiment 14;R+2;Escalier;Escalier;4.98;4.4;18.74;21.86;3.333;578134.272;4124884.099;Géométrie et position simulées;Libellé générique;
+Z-14-2-03;Bâtiment 14;R+2;Info Chimie;Laboratoire;20.2;4.98;50.35;100.47;3.333;578141.273;4124873.994;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-14-2-04;Bâtiment 14;R+2;Salle 02;Salle de cours;12.8;4.97;35.53;63.57;3.333;578152.151;4124858.291;Géométrie et position simulées;Libellé générique;
+Z-14-2-05;Bâtiment 14;R+2;Salle 03;Salle de cours;11.77;4.96;33.46;58.39;3.333;578159.146;4124848.194;Géométrie et position simulées;Libellé générique;
+Z-14-2-06;Bâtiment 14;R+2;Salle 04;Salle de cours;11.78;4.96;33.46;58.38;3.333;578142.569;4124885.327;Géométrie et position simulées;Libellé générique;
+Z-14-2-07;Bâtiment 14;R+2;Salle 05;Salle de cours;12.8;4.97;35.53;63.57;3.333;578149.564;4124875.23;Géométrie et position simulées;Libellé générique;
+Z-14-2-08;Bâtiment 14;R+2;Salle 06;Salle de cours;12.8;4.97;35.54;63.64;3.333;578158.334;4124862.57;Géométrie et position simulées;Libellé générique;
+Z-14-2-09;Bâtiment 14;R+2;Salle 07;Salle de cours;11.8;4.98;33.54;58.69;3.333;578165.336;4124852.463;Géométrie et position simulées;Libellé générique;
+Z-15-0-01;Bâtiment 15;RDC;Circulation;Circulation;104.94;17.05;243.96;356.43;4.5;578052.733;4124855.729;Géométrie et position simulées;Libellé générique;
+Z-15-0-02;Bâtiment 15;RDC;Escalier;Escalier;7.13;4.4;23.03;31.3;4.5;578008.504;4124831.292;Géométrie et position simulées;Libellé générique;
+Z-15-0-03;Bâtiment 15;RDC;E001;Salle de cours;15.59;7.12;45.38;110.64;4.5;578016.722;4124836.965;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-15-0-04;Bâtiment 15;RDC;E002;Salle de cours;15.59;7.08;45.3;110.04;4.5;578029.552;4124845.825;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-0-05;Bâtiment 15;RDC;E003;Salle de cours;15.59;7.04;45.22;109.43;4.5;578042.381;4124854.685;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-0-06;Bâtiment 15;RDC;E004;Salle de cours;13.04;6.99;40.04;90.99;4.5;578056.304;4124864.3;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-15-0-07;Bâtiment 15;RDC;E005;Salle de cours;13.04;6.96;39.97;90.57;4.5;578067.037;4124871.712;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-0-08;Bâtiment 15;RDC;E006;Salle de cours;13.04;6.93;39.91;90.14;4.5;578077.77;4124879.124;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-15-0-09;Bâtiment 15;RDC;E007;Salle de cours;12.03;6.89;37.82;82.75;4.5;578088.086;4124886.248;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-15-0-10;Bâtiment 15;RDC;E008;Salle de cours;12.03;6.91;37.84;82.93;4.5;578017.383;4124825.203;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-15-0-11;Bâtiment 15;RDC;E009;Salle de cours;13.04;6.94;39.94;90.35;4.5;578027.697;4124832.326;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1DB1kgCK6Fap9uz0OP4nY1I82-cowpjqW/view?usp=drivesdk
+Z-15-0-12;Bâtiment 15;RDC;E010;Salle de cours;13.04;6.97;40.0;90.74;4.5;578038.429;4124839.739;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1DB1kgCK6Fap9uz0OP4nY1I82-cowpjqW/view?usp=drivesdk
+Z-15-0-13;Bâtiment 15;RDC;E011;Salle de cours;13.04;7.0;40.06;91.14;4.5;578049.161;4124847.152;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-0-14;Bâtiment 15;RDC;E012;Salle de cours;13.04;7.04;40.13;91.61;4.5;578062.033;4124856.043;Géométrie et position simulées;EDT;https://drive.google.com/file/d/13Fn6GfcOtJo0-asmO950_LqjaR3rvYtc/view?usp=drivesdk
+Z-15-0-15;Bâtiment 15;RDC;E013;Salle de cours;13.04;7.07;40.19;92.01;4.5;578072.765;4124863.456;Géométrie et position simulées;EDT;https://drive.google.com/file/d/11zMmAoG_WGpwG2ErfGuseThlmC80H2To/view?usp=drivesdk
+Z-15-0-16;Bâtiment 15;RDC;E014;Salle de cours;13.04;7.1;40.26;92.4;4.5;578083.497;4124870.869;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1M13VvPKeUmhHgNzZrYTBaAMLixyIebn-/view?usp=drivesdk
+Z-15-0-17;Bâtiment 15;RDC;E015;Salle de cours;12.04;7.13;38.31;85.64;4.5;578093.817;4124877.996;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-1-01;Bâtiment 15;R+1;Circulation;Circulation;104.94;17.05;243.96;356.43;4.5;578052.733;4124855.729;Géométrie et position simulées;Libellé générique;
+Z-15-1-02;Bâtiment 15;R+1;Escalier;Escalier;7.13;4.4;23.03;31.3;4.5;578008.504;4124831.292;Géométrie et position simulées;Libellé générique;
+Z-15-1-03;Bâtiment 15;R+1;E107;Salle de cours;15.59;7.12;45.38;110.64;4.5;578016.722;4124836.965;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1buv5FVnsD3ViOtY9Xj0pd00jm0pX9bGY/view?usp=drivesdk
+Z-15-1-04;Bâtiment 15;R+1;E108;Salle de cours;15.59;7.08;45.3;110.04;4.5;578029.552;4124845.825;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1m9kFNTOlhDxkg7IbL_PYUXeljojxMUC6/view?usp=drivesdk
+Z-15-1-05;Bâtiment 15;R+1;E109;Salle de cours;15.59;7.04;45.22;109.43;4.5;578042.381;4124854.685;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1IikC7yxiyU_3CXYwyTiQM3MOX0ZPtG2h/view?usp=drivesdk
+Z-15-1-06;Bâtiment 15;R+1;E110;Salle de cours;13.04;6.99;40.04;90.99;4.5;578056.304;4124864.3;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1LKMbKhO5PKmnx9-App_W85eEtf-k0JBK/view?usp=drivesdk
+Z-15-1-07;Bâtiment 15;R+1;E111;Salle de cours;13.04;6.96;39.97;90.57;4.5;578067.037;4124871.712;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1W6YFprgD-QDbkfd-6AqRM_LbnV5KKzdO/view?usp=drivesdk
+Z-15-1-08;Bâtiment 15;R+1;E112;Salle de cours;13.04;6.93;39.91;90.14;4.5;578077.77;4124879.124;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1FzE3Oo8KBEqd8vTlkEspJa3ht-HoAbGk/view?usp=drivesdk
+Z-15-1-09;Bâtiment 15;R+1;E113;Salle de cours;12.03;6.89;37.82;82.75;4.5;578088.086;4124886.248;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-15-1-10;Bâtiment 15;R+1;E114;Salle de cours;12.03;6.91;37.84;82.93;4.5;578017.383;4124825.203;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1qf7qrK37mw-rdHFzDbncgpUObFp4zP-i/view?usp=drivesdk
+Z-15-1-11;Bâtiment 15;R+1;E115;Salle de cours;13.04;6.94;39.94;90.35;4.5;578027.697;4124832.326;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-15-1-12;Bâtiment 15;R+1;Salle 10;Salle de cours;13.04;6.97;40.0;90.74;4.5;578038.429;4124839.739;Géométrie et position simulées;Libellé générique;
+Z-15-1-13;Bâtiment 15;R+1;Salle 11;Salle de cours;13.04;7.0;40.06;91.14;4.5;578049.161;4124847.152;Géométrie et position simulées;Libellé générique;
+Z-15-1-14;Bâtiment 15;R+1;Salle 12;Salle de cours;13.04;7.04;40.13;91.61;4.5;578062.033;4124856.043;Géométrie et position simulées;Libellé générique;
+Z-15-1-15;Bâtiment 15;R+1;Salle 13;Salle de cours;13.04;7.07;40.19;92.01;4.5;578072.765;4124863.456;Géométrie et position simulées;Libellé générique;
+Z-15-1-16;Bâtiment 15;R+1;Salle 14;Salle de cours;13.04;7.1;40.26;92.4;4.5;578083.497;4124870.869;Géométrie et position simulées;Libellé générique;
+Z-15-1-17;Bâtiment 15;R+1;Salle 15;Salle de cours;12.04;7.13;38.31;85.64;4.5;578093.817;4124877.996;Géométrie et position simulées;Libellé générique;
+Z-16-0-01;Bâtiment 16;RDC;Circulation;Circulation;84.1;74.6;420.6;738.8;4.5;578136.307;4124819.923;Géométrie et position simulées;Libellé générique;
+Z-16-0-02;Bâtiment 16;RDC;Info 1;Laboratoire;13.69;8.95;44.82;119.72;4.5;578048.297;4124816.983;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1keOWzMDhFsBfuCJU2yUk0V4_6mmqpdcY/view?usp=drivesdk
+Z-16-0-03;Bâtiment 16;RDC;Info 2;Laboratoire;13.0;8.64;42.98;110.37;4.5;578055.991;4124806.124;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1MTzspxwTErrjVCadj9HOYySeJQPOFHy-/view?usp=drivesdk
+Z-16-0-04;Bâtiment 16;RDC;Info 3;Laboratoire;13.0;8.34;42.39;106.49;4.5;578063.513;4124795.522;Géométrie et position simulées;EDT;https://drive.google.com/file/d/13CCCD1O4aC-MqFX2K0wgTtYOXgKdnLq1/view?usp=drivesdk
+Z-16-0-05;Bâtiment 16;RDC;Info 4;Laboratoire;13.0;8.59;42.97;102.96;4.5;578071.037;4124784.894;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-16-0-06;Bâtiment 16;RDC;Info 5;Laboratoire;20.77;10.32;61.88;170.04;4.5;578061.903;4124819.759;Géométrie et position simulées;EDT;https://drive.google.com/file/d/167qNATkP8-pkS8c4wtPylN5RmONoO-OF/view?usp=drivesdk
+Z-16-0-07;Bâtiment 16;RDC;Info 6;Laboratoire;17.0;10.7;55.02;178.66;4.5;578071.772;4124805.995;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1g4cb1ld7TYrRTlNOODnL5EPUi1fc13sR/view?usp=drivesdk
+Z-16-0-08;Bâtiment 16;RDC;Escalier Ouest;Escalier;10.84;6.0;33.54;64.61;4.5;578078.399;4124796.651;Géométrie et position simulées;Libellé générique;
+Z-16-0-09;Bâtiment 16;RDC;Atelier;Laboratoire;15.9;9.0;49.82;127.61;4.5;578084.437;4124791.28;Géométrie et position simulées;Libellé générique;
+Z-16-0-10;Bâtiment 16;RDC;TD 01;Salle de cours;13.0;6.2;38.17;79.1;4.5;578097.518;4124799.003;Géométrie et position simulées;Libellé générique;
+Z-16-0-11;Bâtiment 16;RDC;TD 02;Salle de cours;13.0;6.44;38.65;82.2;4.5;578108.137;4124806.5;Géométrie et position simulées;Libellé générique;
+Z-16-0-12;Bâtiment 16;RDC;TD 03;Salle de cours;13.0;6.68;39.13;85.3;4.5;578118.756;4124813.998;Géométrie et position simulées;Libellé générique;
+Z-16-0-13;Bâtiment 16;RDC;Bureau 1;Annexe;16.68;4.55;42.05;72.83;4.5;578103.649;4124860.89;Géométrie et position simulées;Libellé générique;
+Z-16-0-14;Bâtiment 16;RDC;Bureau 2;Annexe;16.0;4.2;40.08;64.61;4.5;578113.078;4124847.564;Géométrie et position simulées;Libellé générique;
+Z-16-0-15;Bâtiment 16;RDC;Bureau 3;Annexe;11.0;3.87;29.52;41.36;4.5;578120.909;4124836.5;Géométrie et position simulées;Libellé générique;
+Z-16-0-16;Bâtiment 16;RDC;Escalier Est;Escalier;6.0;3.65;19.17;21.51;4.5;578125.842;4124829.531;Géométrie et position simulées;Libellé générique;
+Z-16-0-17;Bâtiment 16;RDC;Local;Annexe;10.0;9.0;37.93;80.87;4.5;578127.968;4124821.375;Géométrie et position simulées;Libellé générique;
+Z-16-0-18;Bâtiment 16;RDC;A;Amphithéâtre;23.97;14.1;75.43;330.55;4.5;578116.145;4124865.196;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1aXiVyne-Lk4QirPn5DttP-D1nVGjON6B/view?usp=drivesdk
+Z-16-0-19;Bâtiment 16;RDC;B;Amphithéâtre;24.0;14.59;76.7;344.28;4.5;578129.96;4124845.657;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1aXiVyne-Lk4QirPn5DttP-D1nVGjON6B/view?usp=drivesdk
+Z-16-0-20;Bâtiment 16;RDC;C;Amphithéâtre;26.8;15.14;83.1;396.6;4.5;578144.597;4124824.954;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1aXiVyne-Lk4QirPn5DttP-D1nVGjON6B/view?usp=drivesdk
+Z-16-0-21;Bâtiment 16;RDC;Séminaire;Amphithéâtre;41.96;19.89;104.31;648.15;4.5;578078.094;4124759.875;Géométrie et position simulées;Libellé générique;
+Z-16-0-22;Bâtiment 16;RDC;Atelier 1;Laboratoire;13.0;12.59;49.3;128.55;4.5;578090.831;4124780.12;Géométrie et position simulées;Libellé générique;
+Z-16-0-23;Bâtiment 16;RDC;Atelier 2;Laboratoire;13.0;9.46;44.71;121.6;4.5;578101.498;4124787.868;Géométrie et position simulées;Libellé générique;
+Z-16-0-24;Bâtiment 16;RDC;Atelier 3;Laboratoire;13.0;9.25;44.29;118.87;4.5;578112.126;4124795.355;Géométrie et position simulées;Libellé générique;
+Z-16-0-25;Bâtiment 16;RDC;Atelier 4;Laboratoire;13.0;9.04;43.87;116.15;4.5;578122.754;4124802.841;Géométrie et position simulées;Libellé générique;
+Z-16-0-26;Bâtiment 16;RDC;Atelier 5;Laboratoire;13.0;12.17;50.45;115.43;4.5;578133.529;4124810.304;Géométrie et position simulées;Libellé générique;
+Z-16-1-01;Bâtiment 16;R+1;Circulation;Circulation;84.1;74.6;420.6;738.8;4.5;578136.307;4124819.923;Géométrie et position simulées;Libellé générique;
+Z-16-1-02;Bâtiment 16;R+1;Info 7;Laboratoire;13.69;8.95;44.82;119.72;4.5;578048.297;4124816.983;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1U4qio7PiAeDAW7CjBYJV_dZFJNo7KN0x/view?usp=drivesdk
+Z-16-1-03;Bâtiment 16;R+1;Info 8;Laboratoire;13.0;8.64;42.98;110.37;4.5;578055.991;4124806.124;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-16-1-04;Bâtiment 16;R+1;Info 9;Laboratoire;13.0;8.34;42.39;106.49;4.5;578063.513;4124795.522;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-16-1-05;Bâtiment 16;R+1;Info 10;Laboratoire;13.0;8.59;42.97;102.96;4.5;578071.037;4124784.894;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1m9kFNTOlhDxkg7IbL_PYUXeljojxMUC6/view?usp=drivesdk
+Z-16-1-06;Bâtiment 16;R+1;Info 11;Laboratoire;20.77;10.32;61.88;170.04;4.5;578061.903;4124819.759;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1M13VvPKeUmhHgNzZrYTBaAMLixyIebn-/view?usp=drivesdk
+Z-16-1-07;Bâtiment 16;R+1;Info 12;Laboratoire;17.0;10.7;55.02;178.66;4.5;578071.772;4124805.995;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1btEDG9_JC2USuiD-F-ozBs4F4IVK3h3c/view?usp=drivesdk
+Z-16-1-08;Bâtiment 16;R+1;Escalier Ouest;Escalier;10.84;6.0;33.54;64.61;4.5;578078.399;4124796.651;Géométrie et position simulées;Libellé générique;
+Z-16-1-09;Bâtiment 16;R+1;Atelier;Laboratoire;15.9;9.0;49.82;127.61;4.5;578084.437;4124791.28;Géométrie et position simulées;Libellé générique;
+Z-16-1-10;Bâtiment 16;R+1;TD 01;Salle de cours;13.0;6.2;38.17;79.1;4.5;578097.518;4124799.003;Géométrie et position simulées;Libellé générique;
+Z-16-1-11;Bâtiment 16;R+1;TD 02;Salle de cours;13.0;6.44;38.65;82.2;4.5;578108.137;4124806.5;Géométrie et position simulées;Libellé générique;
+Z-16-1-12;Bâtiment 16;R+1;TD 03;Salle de cours;13.0;6.68;39.13;85.3;4.5;578118.756;4124813.998;Géométrie et position simulées;Libellé générique;
+Z-16-1-13;Bâtiment 16;R+1;Bureau 1;Annexe;16.68;4.55;42.05;72.83;4.5;578103.649;4124860.89;Géométrie et position simulées;Libellé générique;
+Z-16-1-14;Bâtiment 16;R+1;Bureau 2;Annexe;16.0;4.2;40.08;64.61;4.5;578113.078;4124847.564;Géométrie et position simulées;Libellé générique;
+Z-16-1-15;Bâtiment 16;R+1;Bureau 3;Annexe;11.0;3.87;29.52;41.36;4.5;578120.909;4124836.5;Géométrie et position simulées;Libellé générique;
+Z-16-1-16;Bâtiment 16;R+1;Escalier Est;Escalier;6.0;3.65;19.17;21.51;4.5;578125.842;4124829.531;Géométrie et position simulées;Libellé générique;
+Z-16-1-17;Bâtiment 16;R+1;Local;Annexe;10.0;9.0;37.93;80.87;4.5;578127.968;4124821.375;Géométrie et position simulées;Libellé générique;
+Z-16-1-18;Bâtiment 16;R+1;Recherche 1;Laboratoire;23.97;14.1;75.43;330.55;4.5;578116.145;4124865.196;Géométrie et position simulées;Libellé générique;
+Z-16-1-19;Bâtiment 16;R+1;Recherche 2;Laboratoire;24.0;14.59;76.7;344.28;4.5;578129.96;4124845.657;Géométrie et position simulées;Libellé générique;
+Z-16-1-20;Bâtiment 16;R+1;Recherche 3;Laboratoire;26.8;15.14;83.1;396.6;4.5;578144.597;4124824.954;Géométrie et position simulées;Libellé générique;
+Z-16-1-21;Bâtiment 16;R+1;Recherche 4;Laboratoire;41.96;19.89;104.31;648.15;4.5;578078.094;4124759.875;Géométrie et position simulées;Libellé générique;
+Z-16-1-22;Bâtiment 16;R+1;Atelier 1;Laboratoire;13.0;12.59;49.3;128.55;4.5;578090.831;4124780.12;Géométrie et position simulées;Libellé générique;
+Z-16-1-23;Bâtiment 16;R+1;Atelier 2;Laboratoire;13.0;9.46;44.71;121.6;4.5;578101.498;4124787.868;Géométrie et position simulées;Libellé générique;
+Z-16-1-24;Bâtiment 16;R+1;Atelier 3;Laboratoire;13.0;9.25;44.29;118.87;4.5;578112.126;4124795.355;Géométrie et position simulées;Libellé générique;
+Z-16-1-25;Bâtiment 16;R+1;Atelier 4;Laboratoire;13.0;9.04;43.87;116.15;4.5;578122.754;4124802.841;Géométrie et position simulées;Libellé générique;
+Z-16-1-26;Bâtiment 16;R+1;Atelier 5;Laboratoire;13.0;12.17;50.45;115.43;4.5;578133.529;4124810.304;Géométrie et position simulées;Libellé générique;
+Z-17-0-01;Bâtiment 17;RDC;Circulation;Circulation;21.47;2.55;48.01;54.7;3.25;578028.226;4124804.489;Géométrie et position simulées;Libellé générique;
+Z-17-0-02;Bâtiment 17;RDC;Escalier;Escalier;7.13;3.25;20.67;22.93;3.25;578018.01;4124803.283;Géométrie et position simulées;Libellé générique;
+Z-17-0-03;Bâtiment 17;RDC;S1;Salle de cours;18.25;7.1;50.46;127.62;3.25;578026.822;4124809.327;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1m9kFNTOlhDxkg7IbL_PYUXeljojxMUC6/view?usp=drivesdk
+Z-17-0-04;Bâtiment 17;RDC;S2;Salle de cours;13.79;10.8;48.97;147.67;3.25;578028.431;4124794.72;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1Yf-CNr8l5o6_RNUnKa1UybPTtRZ5kLzP/view?usp=drivesdk
+Z-17-0-05;Bâtiment 17;RDC;S3;Salle de cours;13.84;10.74;49.09;91.92;3.25;578032.665;4124802.725;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1qRO_KNL3O5HqDMpJxz9qUSR5-mHTxs8A/view?usp=drivesdk
+Z-17-1-01;Bâtiment 17;R+1;Circulation;Circulation;21.47;2.55;48.01;54.7;3.25;578028.226;4124804.489;Géométrie et position simulées;Libellé générique;
+Z-17-1-02;Bâtiment 17;R+1;Escalier;Escalier;7.13;3.25;20.67;22.93;3.25;578018.01;4124803.283;Géométrie et position simulées;Libellé générique;
+Z-17-1-03;Bâtiment 17;R+1;S4;Salle de cours;18.25;7.1;50.46;127.62;3.25;578026.822;4124809.327;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1AUtDaz3-7U6uXqobUrelRQTbAm6kPqGD/view?usp=drivesdk
+Z-17-1-04;Bâtiment 17;R+1;S6;Salle de cours;13.79;10.8;48.97;147.67;3.25;578028.431;4124794.72;Géométrie et position simulées;EDT;https://drive.google.com/file/d/17o4PiglcUJZDs1U3XxdQM7vPwe-spE4j/view?usp=drivesdk
+Z-17-1-05;Bâtiment 17;R+1;S7;Salle de cours;13.84;10.74;49.09;91.92;3.25;578032.665;4124802.725;Géométrie et position simulées;EDT;https://drive.google.com/file/d/1qej6SLqlUc_iYF_WPOjrNC_66bIWWItI/view?usp=drivesdk
+Z-18-0-01;Bâtiment 18;RDC;D;Amphithéâtre;20.34;17.72;75.92;315.79;6.0;578120.732;4124776.244;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-18-0-02;Bâtiment 18;RDC;E;Amphithéâtre;25.59;21.33;93.71;359.44;6.0;578160.903;4124803.867;Géométrie et position simulées;EDT;https://drive.google.com/file/d/19N5g9BobrMYT-ITWQZ-1RzRDrLvvw8xq/view?usp=drivesdk
+Z-18-0-03;Bâtiment 18;RDC;Circulation;Circulation;29.2;4.11;66.32;115.62;6.0;578142.964;4124787.459;Géométrie et position simulées;Libellé générique;
+Z-18-0-04;Bâtiment 18;RDC;Prépa 1;Salle de cours;14.45;11.56;51.85;143.88;6.0;578141.685;4124777.567;Géométrie et position simulées;Libellé générique;
+Z-18-0-05;Bâtiment 18;RDC;Prépa 2;Salle de cours;14.75;11.45;52.24;167.68;6.0;578153.103;4124785.156;Géométrie et position simulées;Libellé générique;
+Z-19-0-01;Bâtiment 19;RDC;Circulation;Circulation;12.7;2.55;30.44;32.3;6.0;578042.667;4124784.383;Géométrie et position simulées;Libellé générique;
+Z-19-0-02;Bâtiment 19;RDC;Bureau;Annexe;12.68;4.36;33.93;54.43;6.0;578040.705;4124787.189;Géométrie et position simulées;Libellé générique;
+Z-19-0-03;Bâtiment 19;RDC;Réserve;Annexe;12.69;4.36;33.94;54.48;6.0;578044.629;4124781.576;Géométrie et position simulées;Libellé générique;
+Z-20-0-01;Bâtiment 20;RDC;Circulation;Circulation;39.37;8.49;95.72;99.29;3.25;578156.043;4124768.183;Géométrie et position simulées;Libellé générique;
+Z-20-0-02;Bâtiment 20;RDC;Escalier;Escalier;4.4;2.96;14.64;12.87;3.25;578140.19;4124760.289;Géométrie et position simulées;Libellé générique;
+Z-20-0-03;Bâtiment 20;RDC;Bureau;Annexe;14.05;3.13;34.19;42.78;3.25;578147.781;4124765.607;Géométrie et position simulées;Libellé générique;
+Z-20-0-04;Bâtiment 20;RDC;Archives;Annexe;18.37;3.37;43.2;59.81;3.25;578163.2;4124776.414;Géométrie et position simulées;Libellé générique;
+Z-20-0-05;Bâtiment 20;RDC;Étude;Bibliothèque;8.65;3.48;24.1;29.58;3.25;578144.987;4124757.181;Géométrie et position simulées;Libellé générique;
+Z-20-0-06;Bâtiment 20;RDC;Salle 04;Salle de cours;9.72;3.38;26.09;32.31;3.25;578152.493;4124762.441;Géométrie et position simulées;Libellé générique;
+Z-20-0-07;Bâtiment 20;RDC;Salle 05;Salle de cours;18.45;3.24;43.1;57.62;3.25;578166.081;4124771.968;Géométrie et position simulées;Libellé générique;
+Z-20-1-01;Bâtiment 20;R+1;Circulation;Circulation;39.37;8.49;95.72;99.29;3.25;578156.043;4124768.183;Géométrie et position simulées;Libellé générique;
+Z-20-1-02;Bâtiment 20;R+1;Escalier;Escalier;4.4;2.96;14.64;12.87;3.25;578140.19;4124760.289;Géométrie et position simulées;Libellé générique;
+Z-20-1-03;Bâtiment 20;R+1;Bureau;Annexe;14.05;3.13;34.19;42.78;3.25;578147.781;4124765.607;Géométrie et position simulées;Libellé générique;
+Z-20-1-04;Bâtiment 20;R+1;Archives;Annexe;18.37;3.37;43.2;59.81;3.25;578163.2;4124776.414;Géométrie et position simulées;Libellé générique;
+Z-20-1-05;Bâtiment 20;R+1;Étude;Bibliothèque;8.65;3.48;24.1;29.58;3.25;578144.987;4124757.181;Géométrie et position simulées;Libellé générique;
+Z-20-1-06;Bâtiment 20;R+1;Salle 04;Salle de cours;9.72;3.38;26.09;32.31;3.25;578152.493;4124762.441;Géométrie et position simulées;Libellé générique;
+Z-20-1-07;Bâtiment 20;R+1;Salle 05;Salle de cours;18.45;3.24;43.1;57.62;3.25;578166.081;4124771.968;Géométrie et position simulées;Libellé générique;
+Z-21-0-01;Bâtiment 21;RDC;Atelier;Laboratoire;19.02;7.66;46.2;85.06;4.5;578057.155;4124770.191;Géométrie et position simulées;Libellé générique;
+Z-21-0-02;Bâtiment 21;RDC;Circulation;Circulation;20.89;2.7;44.18;49.82;4.5;578058.196;4124765.945;Géométrie et position simulées;Libellé générique;
+Z-21-0-03;Bâtiment 21;RDC;Séminaire;Salle de cours;13.7;12.9;45.6;92.11;4.5;578059.732;4124761.477;Géométrie et position simulées;Libellé générique;
