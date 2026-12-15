@@ -2,7 +2,7 @@
 
 Explore a reconstruction of the Faculté des Sciences de Bizerte in Zarzouna, Tunisia. Help Inès work out why her connection slows down in E012. Use the same access point identifiers in the game, the cabling schedules and the UniFi Design Center study.
 
-[Download v1.1.0](https://github.com/FediMechergui/raghed-fsb-wifi/releases/tag/v1.1.0) · [Illustrated field guide](docs/Raghed_Field_Guide.pdf) · [UniFi setup](docs/unifi-setup.md) · [Game tutorial](docs/game-tutorial.md) · [Guide en français](Raghed_guide.md)
+[Download v1.1.0](https://github.com/FediMechergui/raghed-fsb-wifi/releases/tag/v1.1.0) · [All documentation (ZIP)](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/Raghed_FSB_Documentation.zip) · [UniFi setup](docs/unifi-setup.md) · [Game tutorial](docs/game-tutorial.md) · [Guide en français](Raghed_guide.md)
 
 ![Raghed in the opening sequence on the FSB campus](docs/images/Prologue.png)
 
@@ -24,7 +24,13 @@ Press **T** by Inès, **M** to raise the meter, **J** for link details and **X**
 | Look up a room or building | [Interior atlas](FSB_Atlas_interieurs.pdf) · [Room index](FSB_UniFi/Index_salles.csv) · [Scale checks](FSB_Etude/Mesures.md) |
 | Build, test or adapt the project | [Developer instructions](docs/development.md) · [Third-party credits](Raghed_credits.md) · [Release checksums](Raghed_SHA256.txt) |
 
-The [release](https://github.com/FediMechergui/raghed-fsb-wifi/releases/tag/v1.1.0) includes the portable game, installer, standalone Godot source archive, checksums and a 12-page PDF. Choose **Source code (zip)** on that page to obtain the entire repository with the study and all guides. The smaller **Raghed_Godot.zip** contains the game source and its development helpers.
+## Offline documentation
+
+Extract the [complete documentation ZIP](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/Raghed_FSB_Documentation.zip) and open **START.html**. It includes both illustrated guides, the game walkthrough, an interactive campus map, the room atlas, cabling and port schedules, the radio model and developer instructions. In the map, search for **SW-15** to see all three radios that share the switch.
+
+[UniFi design PDF](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/FSB_UniFi_Design_Guide.pdf) · [UniFi-only documentation ZIP](https://github.com/FediMechergui/raghed-fsb-wifi/releases/download/v1.1.0/FSB_UniFi_Documentation.zip) · [Game and network field guide](docs/Raghed_Field_Guide.pdf)
+
+The [release](https://github.com/FediMechergui/raghed-fsb-wifi/releases/tag/v1.1.0) also includes the portable game, installer and checksums. For the full tagged repository choose **Source code (zip)**. For the game source and development helpers alone choose **Raghed_Godot.zip**.
 
 ## One investigation, two access points
 
