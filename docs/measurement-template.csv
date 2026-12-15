@@ -1,0 +1,1 @@
+source,variant,date_time_with_zone,point_id,building,level,room,relative_location,receiver_height_m,door_state,client_class,serving_ap,band_ghz,channel,width_mhz,rx_dbm,return_dbm,noise_dbm,load_clients,provider_scenario,test_endpoint,down_mbps,up_mbps,latency_ms,loss_percent,limiter,notes

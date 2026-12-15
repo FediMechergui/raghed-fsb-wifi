@@ -1,6 +1,4 @@
 from pathlib import Path
-import sys
-sys.path.insert(0,str(Path('work/voice/lib').resolve()))
 import soundfile as sf,numpy as np
 # A pair of original 8-bar themes, lead and drums on separate stems.
 rate=24000
@@ -60,7 +58,7 @@ for i,(x,n) in enumerate(phrase):
   if bar==0 and (i<5 or 15<i<23):continue
   note(bed,n,x+bar+.014,2.8,.088*rng.uniform(.73,1.02),-.28 if bar==0 else .17,'silk')
   if bar==32 and i%3==1:note(bed,n+12,x+bar+.08,2.,.022,-.42,'silk')
-p=Path('outputs/FSB_Godot/assets/audio')
+p=Path('FSB_Godot/assets/audio')
 for k,path,level in [(bed,'sillage',.117),(rhythm,'sillage_pulse',.093)]:
  stereo=k.copy()
  for d,g in [(.061,.091),(.089,.08),(.114,.06),(.23,.045),(.47,.10 if path=='sillage' else .011),(.939,.048 if path=='sillage' else .01)]:

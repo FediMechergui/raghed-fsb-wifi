@@ -17,7 +17,7 @@ La texture individuelle raghed.png et les atlas portrait.png et campus.png ont �
 
 ## Distribution principale
 
-« Casual People » par [vinish.dev](https://vinish.dev/free-3d-models/casual-people/), sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Voir les [crédits de chaque modèle](campus/CREDITS.txt), la [notice du créateur](campus/LICENSE.txt), les [conditions complètes](https://creativecommons.org/licenses/by/4.0/legalcode) et le [lot GLB original](https://vinish-models.pages.dev/casual-people/casual-people.zip).
+« Casual People » par [vinish.dev](https://vinish.dev/free-3d-models/casual-people/), sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Voir les [crédits de chaque modèle](FSB_Godot/assets/people/campus/CREDITS.txt), la [notice du créateur](FSB_Godot/assets/people/campus/LICENSE.txt), les [conditions complètes](https://creativecommons.org/licenses/by/4.0/legalcode) et le [lot GLB original](https://vinish-models.pages.dev/casual-people/casual-people.zip).
 
 Les dix modèles retenus sont Woman in Denim Jacket, Woman in Tracksuit, Woman in Dungarees, Woman in Oversized Sweater, Woman in Puffer Jacket, Man in Hoodie, Man in Polo Shirt, Man with Backpack, Man in Flannel Shirt et Man in Shorts and Cap. Les modèles source possèdent les animations Idle, Walk et Run. Seul le choix de la scène par défaut a été explicité dans les fichiers GLB pour l’import dans Godot.
 
@@ -25,7 +25,7 @@ Le projet modifie à l’exécution les proportions, les couleurs et les matéri
 
 ## Ressources du prototype
 
-Les anciens fichiers woman.glb et man.glb proviennent de [Woman Casual](https://poly.pizza/m/jpKRgGDxhk) et [Man](https://poly.pizza/m/HMnuH5geEG) de Quaternius sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). La liste des animations a été réduite à la marche, à la course et au repos. Le [texte CC0](CC0-1.0.txt) est inclus. Ces fichiers de référence ne sont plus utilisés par la scène principale.
+Les anciens fichiers woman.glb et man.glb proviennent de [Woman Casual](https://poly.pizza/m/jpKRgGDxhk) et [Man](https://poly.pizza/m/HMnuH5geEG) de Quaternius sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). La liste des animations a été réduite à la marche, à la course et au repos. Le [texte CC0](FSB_Godot/assets/people/CC0-1.0.txt) est inclus. Ces fichiers de référence ne sont plus utilisés par la scène principale.
 
 
 # FSB Signal · Crédits audio
@@ -74,7 +74,7 @@ Les trois jeux de textures de Rob Tuytel sont diffusés par [Poly Haven](https:/
 | `bois` | [Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) | Portes et panneaux |
 | `beton` | [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) | Marches, seuils et patine des enduits |
 
-Les sept fichiers JPEG 1K d’origine ont été contrôlés à partir des empreintes MD5 publiées par Poly Haven. Le suffixe `_normal` indique les normales OpenGL et `_rough` la rugosité. Les références de l’enduit et des toitures figurent dans [la fiche des matériaux](../materials/SOURCES.md).
+Les sept fichiers JPEG 1K d’origine ont été contrôlés à partir des empreintes MD5 publiées par Poly Haven. Le suffixe `_normal` indique les normales OpenGL et `_rough` la rugosité. Les références de l’enduit et des toitures figurent dans [la fiche des matériaux](FSB_Godot/assets/materials/SOURCES.md).
 
 
 
@@ -111,7 +111,7 @@ Les cartes JPEG proviennent de [Poly Haven](https://polyhaven.com/license) sous 
 
 ## Rugosité des sols
 
-Les trois premières cartes de rugosité proviennent de Poly Haven. La dernière est issue de la bibliothèque [ambientCG](https://docs.ambientcg.com/license/), également sous CC0. Les [autres cartes de sol](../materials/SOURCES.md) accompagnent ces ressources.
+Les trois premières cartes de rugosité proviennent de Poly Haven. La dernière est issue de la bibliothèque [ambientCG](https://docs.ambientcg.com/license/), également sous CC0. Les [autres cartes de sol](FSB_Godot/assets/materials/SOURCES.md) accompagnent ces ressources.
 
 - [paving_rough.jpg](https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_rough_1k.jpg)
 - [soil_rough.jpg](https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandy_gravel/sandy_gravel_rough_1k.jpg)

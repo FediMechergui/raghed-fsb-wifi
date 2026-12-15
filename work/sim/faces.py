@@ -2,7 +2,7 @@ import numpy as np,json,struct
 from scipy.interpolate import RBFInterpolator
 from pathlib import Path
 P=Path('work/heads')
-D=Path('outputs/FSB_Godot/assets/visages')
+D=Path('FSB_Godot/assets/visages')
 tiles=json.loads((P/'scanned.json').read_text())
 anchors=json.loads((P/'landmarks.json').read_text())
 def geom(file):

@@ -62,7 +62,7 @@ Le tracé extérieur commun représente **environ 1 526 m d’axes** après déd
 
 [Adressage et baux](VLAN.csv) · [Profils par port](Profils.csv) · [Réglages par AP](AP.csv)
 
-Le plan proposé conserve les plages IPv4, durées DHCP et noms de réseaux du [rapport d’avancement, pages 4, 5 et 7](../Rapport_avancement_WiFi_FSB_actualise.pdf). Vérifier tout chevauchement avec le réseau universitaire et les VPN avant raccordement. Le fonctionnement de cette variante diffère du modèle initial à deux cœurs et contrôleurs CAPWAP.
+Le plan proposé conserve les plages IPv4, durées DHCP et noms de réseaux du [rapport d’avancement, repris dans le tableau VLAN](VLAN.csv). Vérifier tout chevauchement avec le réseau universitaire et les VPN avant raccordement. Le fonctionnement de cette variante diffère du modèle initial à deux cœurs et contrôleurs CAPWAP.
 
 1. **Routage.** GW-09 héberge UniFi Network, les interfaces des VLAN, le DHCP local et le relais DNS des clients. Utiliser la première adresse disponible de chaque réseau comme passerelle et serveur DNS proposé. Les deux suivantes sont réservées à une éventuelle évolution redondante. Aucun VRRP, relais DHCP externe ou double cœur n’est actif dans ce pilote. Réserver le VLAN 100 aux services fixes. Si le DHCP migre vers ce VLAN, valider les relais puis désactiver les étendues concurrentes.
 2. **Gestion.** Le VLAN 99 utilise 192.168.36.0/24. GW-09 prend .1, AGG-09 prend .4, les SW-01 à SW-21 prennent .11 à .31 et les AP prennent .51 à .97 dans l’ordre CU-01 à CU-47. Réserver les adresses fixes hors de la plage .180–.254. Confirmer les identités et numéros de série avant adoption. Préparer la gestion et la reprise sur un banc isolé.

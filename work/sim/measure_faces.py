@@ -4,7 +4,7 @@ import numpy as np
 import mediapipe as mp
 import json
 p=Path('work/heads')
-d=Path('outputs/FSB_Godot/assets/visages')
+d=Path('FSB_Godot/assets/visages')
 options=mp.tasks.vision.FaceLandmarkerOptions(base_options=mp.tasks.BaseOptions(model_asset_path=str(p/'landmarks.task')),num_faces=1,min_face_detection_confidence=.25,min_face_presence_confidence=.35)
 data=[]
 with mp.tasks.vision.FaceLandmarker.create_from_options(options) as lm:

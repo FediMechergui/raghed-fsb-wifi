@@ -1,7 +1,7 @@
 """Raghed - Apres les cours, Windows x64 / Python 3.12 standard library only.
 Run from the worktree root. Default source and destination are in outputs.
-  python work/installer/build_msi.py --verify
-  python work/installer/build_msi.py --check-only
+  python work/installer/raghed_msi.py --verify
+  python work/installer/raghed_msi.py --check-only
 Tests use MSI administrative extraction into a NEW subdirectory under work/installer.
 No normal installation, custom action, network call, elevation or EXE execution.
 """
